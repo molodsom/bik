@@ -23382,34 +23382,6 @@
   </row>
   <row>
     <index>835</index>
-    <bic>043304711</bic>
-    <namep>АО КБ "ХЛЫНОВ"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>33</rgn>
-    <ind>610002</ind>
-    <tnp>г</tnp>
-    <nnp>Киров</nnp>
-    <adr>ул Успенская, 40</adr>
-    <datein>1999-04-26</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>3304711000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810100000000711</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>85</ck>
-    <accountcbrbic>043304001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>254</regn>
-    <prntbic/>
-    <englname>Bank "Khlynov"</englname>
-    <swbic>KHOARU22</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>836</index>
     <bic>043601944</bic>
     <namep>Филиал АО АКБ "НОВИКОМБАНК" в г. Тольятти</namep>
     <cntrcd>RU</cntrcd>
@@ -23437,7 +23409,7 @@
     <dateout/>
   </row>
   <row>
-    <index>837</index>
+    <index>836</index>
     <bic>041081002</bic>
     <namep>ПУ БАНКА РОССИИ МАГИСТРАЛЬНОЕ</namep>
     <cntrcd/>
@@ -23465,7 +23437,7 @@
     <dateout/>
   </row>
   <row>
-    <index>838</index>
+    <index>837</index>
     <bic>044780002</bic>
     <namep>ПУ БАНКА РОССИИ НАХИМОВСКОЕ</namep>
     <cntrcd/>
@@ -23493,7 +23465,7 @@
     <dateout/>
   </row>
   <row>
-    <index>839</index>
+    <index>838</index>
     <bic>045386002</bic>
     <namep>ПУ БАНКА РОССИИ КУСТОВОЕ</namep>
     <cntrcd/>
@@ -23521,7 +23493,7 @@
     <dateout/>
   </row>
   <row>
-    <index>840</index>
+    <index>839</index>
     <bic>041280002</bic>
     <namep>ПУ БАНКА РОССИИ ЦИОЛКОВСКОЕ</namep>
     <cntrcd/>
@@ -23549,7 +23521,7 @@
     <dateout/>
   </row>
   <row>
-    <index>841</index>
+    <index>840</index>
     <bic>044681002</bic>
     <namep>ПУ БАНКА РОССИИ КРЫЛАТСКОЕ</namep>
     <cntrcd/>
@@ -23577,7 +23549,7 @@
     <dateout/>
   </row>
   <row>
-    <index>842</index>
+    <index>841</index>
     <bic>046080002</bic>
     <namep>ПУ БАНКА РОССИИ ДОНСКОЕ</namep>
     <cntrcd/>
@@ -23605,7 +23577,7 @@
     <dateout/>
   </row>
   <row>
-    <index>843</index>
+    <index>842</index>
     <bic>044680002</bic>
     <namep>ПУ БАНКА РОССИИ ДОРОЖНОЕ</namep>
     <cntrcd/>
@@ -23633,7 +23605,7 @@
     <dateout/>
   </row>
   <row>
-    <index>844</index>
+    <index>843</index>
     <bic>042748634</bic>
     <namep>КАЛИНИНГРАДСКОЕ ОТДЕЛЕНИЕ N8626 ПАО СБЕРБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -23661,7 +23633,7 @@
     <dateout/>
   </row>
   <row>
-    <index>845</index>
+    <index>844</index>
     <bic>014705901</bic>
     <namep>УФК по Мурманской области</namep>
     <cntrcd>RU</cntrcd>
@@ -23689,7 +23661,7 @@
     <dateout/>
   </row>
   <row>
-    <index>846</index>
+    <index>845</index>
     <bic>044705615</bic>
     <namep>МУРМАНСКОЕ ОТДЕЛЕНИЕ N8627 ПАО СБЕРБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -23717,7 +23689,7 @@
     <dateout/>
   </row>
   <row>
-    <index>847</index>
+    <index>846</index>
     <bic>042748877</bic>
     <namep>Ф-Л "ЕВРОПЕЙСКИЙ" ПАО "БАНК "САНКТ-ПЕТЕРБУРГ"</namep>
     <cntrcd>RU</cntrcd>
@@ -23745,7 +23717,7 @@
     <dateout/>
   </row>
   <row>
-    <index>848</index>
+    <index>847</index>
     <bic>042748878</bic>
     <namep>КАЛИНИНГРАДСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -23773,7 +23745,7 @@
     <dateout/>
   </row>
   <row>
-    <index>849</index>
+    <index>848</index>
     <bic>012748051</bic>
     <namep>УФК по Калининградской области</namep>
     <cntrcd>RU</cntrcd>
@@ -23801,7 +23773,7 @@
     <dateout/>
   </row>
   <row>
-    <index>850</index>
+    <index>849</index>
     <bic>044525161</bic>
     <namep>КБ "ЛОКО-Банк" (АО)</namep>
     <cntrcd>RU</cntrcd>
@@ -23829,7 +23801,7 @@
     <dateout/>
   </row>
   <row>
-    <index>851</index>
+    <index>850</index>
     <bic>043601968</bic>
     <namep>ФИЛИАЛ № 6318 БАНКА ВТБ (ПАО)</namep>
     <cntrcd>RU</cntrcd>
@@ -23857,7 +23829,7 @@
     <dateout/>
   </row>
   <row>
-    <index>852</index>
+    <index>851</index>
     <bic>044525114</bic>
     <namep>ООО РНКО "Пегасус Пэй"</namep>
     <cntrcd>RU</cntrcd>
@@ -23885,7 +23857,7 @@
     <dateout/>
   </row>
   <row>
-    <index>853</index>
+    <index>852</index>
     <bic>040702701</bic>
     <namep>СТАВРОПОЛЬСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -23913,7 +23885,7 @@
     <dateout/>
   </row>
   <row>
-    <index>854</index>
+    <index>853</index>
     <bic>040702752</bic>
     <namep>ФИЛИАЛ "СТАВРОПОЛЬСКИЙ" АО "АЛЬФА-БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -23941,7 +23913,7 @@
     <dateout/>
   </row>
   <row>
-    <index>855</index>
+    <index>854</index>
     <bic>040702773</bic>
     <namep>Ставропольский ф-л ПАО "Банк ПСБ"</namep>
     <cntrcd>RU</cntrcd>
@@ -23969,7 +23941,7 @@
     <dateout/>
   </row>
   <row>
-    <index>856</index>
+    <index>855</index>
     <bic>044525176</bic>
     <namep>ПАО АКБ "Металлинвестбанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -23997,7 +23969,7 @@
     <dateout/>
   </row>
   <row>
-    <index>857</index>
+    <index>856</index>
     <bic>046015079</bic>
     <namep>Росбанк филиал Юг АО "ТБанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -24025,7 +23997,7 @@
     <dateout/>
   </row>
   <row>
-    <index>858</index>
+    <index>857</index>
     <bic>238000020</bic>
     <namep>ИЗБИРАТЕЛЬНАЯ КОМИССИЯ КУРСКОЙ ОБЛАСТИ</namep>
     <cntrcd>RU</cntrcd>
@@ -24053,7 +24025,7 @@
     <dateout/>
   </row>
   <row>
-    <index>859</index>
+    <index>858</index>
     <bic>200000131</bic>
     <namep>МИД России</namep>
     <cntrcd>RU</cntrcd>
@@ -24081,7 +24053,7 @@
     <dateout/>
   </row>
   <row>
-    <index>860</index>
+    <index>859</index>
     <bic>044525110</bic>
     <namep>ООО РНКО "Финстейт"</namep>
     <cntrcd>RU</cntrcd>
@@ -24109,7 +24081,7 @@
     <dateout/>
   </row>
   <row>
-    <index>861</index>
+    <index>860</index>
     <bic>208000079</bic>
     <namep>Крайизбирком</namep>
     <cntrcd>RU</cntrcd>
@@ -24137,7 +24109,7 @@
     <dateout/>
   </row>
   <row>
-    <index>862</index>
+    <index>861</index>
     <bic>214000061</bic>
     <namep>Облизбирком</namep>
     <cntrcd>RU</cntrcd>
@@ -24165,7 +24137,7 @@
     <dateout/>
   </row>
   <row>
-    <index>863</index>
+    <index>862</index>
     <bic>047144813</bic>
     <namep>НЕФТЕЮГАНСКИЙ ФИЛИАЛ БАНКА "ВБРР" (АО)</namep>
     <cntrcd>RU</cntrcd>
@@ -24193,7 +24165,7 @@
     <dateout/>
   </row>
   <row>
-    <index>864</index>
+    <index>863</index>
     <bic>044525121</bic>
     <namep>ООО РНКО "УНИПЛАС"</namep>
     <cntrcd>RU</cntrcd>
@@ -24221,7 +24193,7 @@
     <dateout/>
   </row>
   <row>
-    <index>865</index>
+    <index>864</index>
     <bic>044525119</bic>
     <namep>ООО РНКО "Эквилибриум"</namep>
     <cntrcd>RU</cntrcd>
@@ -24249,7 +24221,7 @@
     <dateout/>
   </row>
   <row>
-    <index>866</index>
+    <index>865</index>
     <bic>271001005</bic>
     <namep>Избирательная комиссия ХМАО - Югры</namep>
     <cntrcd>RU</cntrcd>
@@ -24277,7 +24249,7 @@
     <dateout/>
   </row>
   <row>
-    <index>867</index>
+    <index>866</index>
     <bic>273000290</bic>
     <namep>Избирательная комиссия Ульяновской области</namep>
     <cntrcd>RU</cntrcd>
@@ -24305,7 +24277,7 @@
     <dateout/>
   </row>
   <row>
-    <index>868</index>
+    <index>867</index>
     <bic>220000008</bic>
     <namep>Избирательная комиссия Воронежской области</namep>
     <cntrcd>RU</cntrcd>
@@ -24333,7 +24305,7 @@
     <dateout/>
   </row>
   <row>
-    <index>869</index>
+    <index>868</index>
     <bic>044525058</bic>
     <namep>АО РНКО "ФуХуэй ИньХан"</namep>
     <cntrcd>RU</cntrcd>
@@ -24361,7 +24333,7 @@
     <dateout/>
   </row>
   <row>
-    <index>870</index>
+    <index>869</index>
     <bic>048073601</bic>
     <namep>БАШКИРСКОЕ ОТДЕЛЕНИЕ N8598 ПАО СБЕРБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -24389,7 +24361,7 @@
     <dateout/>
   </row>
   <row>
-    <index>871</index>
+    <index>870</index>
     <bic>044525066</bic>
     <namep>Ликвидатор ООО РНКО "ЦИФРОВЫЕ РЕШЕНИЯ"</namep>
     <cntrcd>RU</cntrcd>
@@ -24417,7 +24389,7 @@
     <dateout/>
   </row>
   <row>
-    <index>872</index>
+    <index>871</index>
     <bic>290000103</bic>
     <namep>ИК РСО-АЛАНИЯ</namep>
     <cntrcd>RU</cntrcd>
@@ -24445,7 +24417,7 @@
     <dateout/>
   </row>
   <row>
-    <index>873</index>
+    <index>872</index>
     <bic>254000012</bic>
     <namep>Облизбирком</namep>
     <cntrcd>RU</cntrcd>
@@ -24473,7 +24445,7 @@
     <dateout/>
   </row>
   <row>
-    <index>874</index>
+    <index>873</index>
     <bic>296000010</bic>
     <namep>ИК ЧР</namep>
     <cntrcd>RU</cntrcd>
@@ -24501,7 +24473,7 @@
     <dateout/>
   </row>
   <row>
-    <index>875</index>
+    <index>874</index>
     <bic>047501602</bic>
     <namep>ЧЕЛЯБИНСКОЕ ОТДЕЛЕНИЕ N8597 ПАО СБЕРБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -24529,7 +24501,7 @@
     <dateout/>
   </row>
   <row>
-    <index>876</index>
+    <index>875</index>
     <bic>047501787</bic>
     <namep>АО "УГЛЕМЕТБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -24557,7 +24529,7 @@
     <dateout/>
   </row>
   <row>
-    <index>877</index>
+    <index>876</index>
     <bic>047501711</bic>
     <namep>ПАО "ЧЕЛИНДБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -24585,7 +24557,7 @@
     <dateout/>
   </row>
   <row>
-    <index>878</index>
+    <index>877</index>
     <bic>047501779</bic>
     <namep>ПАО "ЧЕЛЯБИНВЕСТБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -24613,7 +24585,7 @@
     <dateout/>
   </row>
   <row>
-    <index>879</index>
+    <index>878</index>
     <bic>044525135</bic>
     <namep>КБ "Ренессанс Кредит" (ООО)</namep>
     <cntrcd>RU</cntrcd>
@@ -24641,7 +24613,7 @@
     <dateout/>
   </row>
   <row>
-    <index>880</index>
+    <index>879</index>
     <bic>047501799</bic>
     <namep>БАНК "СНЕЖИНСКИЙ" АО</namep>
     <cntrcd>RU</cntrcd>
@@ -24669,7 +24641,7 @@
     <dateout/>
   </row>
   <row>
-    <index>881</index>
+    <index>880</index>
     <bic>047501821</bic>
     <namep>ЧЕЛЯБИНСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -24697,7 +24669,7 @@
     <dateout/>
   </row>
   <row>
-    <index>882</index>
+    <index>881</index>
     <bic>044525976</bic>
     <namep>АКБ "Абсолют Банк" (ПАО)</namep>
     <cntrcd>RU</cntrcd>
@@ -24725,7 +24697,7 @@
     <dateout/>
   </row>
   <row>
-    <index>883</index>
+    <index>882</index>
     <bic>043207777</bic>
     <namep>ООО НКО "Тайдон"</namep>
     <cntrcd>RU</cntrcd>
@@ -24753,7 +24725,7 @@
     <dateout/>
   </row>
   <row>
-    <index>884</index>
+    <index>883</index>
     <bic>018209001</bic>
     <namep>УФК по Республике Дагестан</namep>
     <cntrcd>RU</cntrcd>
@@ -24781,7 +24753,7 @@
     <dateout/>
   </row>
   <row>
-    <index>885</index>
+    <index>884</index>
     <bic>203000221</bic>
     <namep>избирательная комиссия Краснодарского края</namep>
     <cntrcd>RU</cntrcd>
@@ -24809,7 +24781,7 @@
     <dateout/>
   </row>
   <row>
-    <index>886</index>
+    <index>885</index>
     <bic>260000867</bic>
     <namep>Избирательная комиссия Ростовской области</namep>
     <cntrcd>RU</cntrcd>
@@ -24837,7 +24809,7 @@
     <dateout/>
   </row>
   <row>
-    <index>887</index>
+    <index>886</index>
     <bic>044525745</bic>
     <namep>Филиал № 7701 Банка ВТБ (ПАО)</namep>
     <cntrcd>RU</cntrcd>
@@ -24865,7 +24837,7 @@
     <dateout/>
   </row>
   <row>
-    <index>888</index>
+    <index>887</index>
     <bic>257000961</bic>
     <namep>Избирательная комиссия Пермского края</namep>
     <cntrcd>RU</cntrcd>
@@ -24893,7 +24865,7 @@
     <dateout/>
   </row>
   <row>
-    <index>889</index>
+    <index>888</index>
     <bic>210000050</bic>
     <namep>избирательная комиссия Амурской области</namep>
     <cntrcd>RU</cntrcd>
@@ -24921,7 +24893,7 @@
     <dateout/>
   </row>
   <row>
-    <index>890</index>
+    <index>889</index>
     <bic>042780104</bic>
     <namep>УФК по Калининградской области</namep>
     <cntrcd>RU</cntrcd>
@@ -24949,7 +24921,7 @@
     <dateout/>
   </row>
   <row>
-    <index>891</index>
+    <index>890</index>
     <bic>204000206</bic>
     <namep>Избирательная комиссия Красноярского края</namep>
     <cntrcd>RU</cntrcd>
@@ -24977,7 +24949,7 @@
     <dateout/>
   </row>
   <row>
-    <index>892</index>
+    <index>891</index>
     <bic>235000565</bic>
     <namep>ИКРК</namep>
     <cntrcd>RU</cntrcd>
@@ -25005,7 +24977,7 @@
     <dateout/>
   </row>
   <row>
-    <index>893</index>
+    <index>892</index>
     <bic>045004162</bic>
     <namep>Филиал АО АКБ "НОВИКОМБАНК" в г. Новосибирске</namep>
     <cntrcd>RU</cntrcd>
@@ -25033,7 +25005,7 @@
     <dateout/>
   </row>
   <row>
-    <index>894</index>
+    <index>893</index>
     <bic>040813744</bic>
     <namep>Дальневосточный ф-л ПАО "Банк ПСБ"</namep>
     <cntrcd>RU</cntrcd>
@@ -25061,7 +25033,7 @@
     <dateout/>
   </row>
   <row>
-    <index>895</index>
+    <index>894</index>
     <bic>041012765</bic>
     <namep>"Азиатско-Тихоокеанский Банк" (АО)</namep>
     <cntrcd>RU</cntrcd>
@@ -25089,7 +25061,7 @@
     <dateout/>
   </row>
   <row>
-    <index>896</index>
+    <index>895</index>
     <bic>040507750</bic>
     <namep>АО "Роял Кредит Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -25117,7 +25089,7 @@
     <dateout/>
   </row>
   <row>
-    <index>897</index>
+    <index>896</index>
     <bic>046577446</bic>
     <namep>ФИЛИАЛ ПАО "БАНК УРАЛСИБ" В Г. ЕКАТЕРИНБУРГ</namep>
     <cntrcd>RU</cntrcd>
@@ -25145,7 +25117,7 @@
     <dateout/>
   </row>
   <row>
-    <index>898</index>
+    <index>897</index>
     <bic>046577964</bic>
     <namep>ФИЛИАЛ "ЕКАТЕРИНБУРГСКИЙ" АО "АЛЬФА-БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -25173,7 +25145,7 @@
     <dateout/>
   </row>
   <row>
-    <index>899</index>
+    <index>898</index>
     <bic>046577975</bic>
     <namep>УРАЛЬСКИЙ Ф-Л ПАО "БАНК ПСБ"</namep>
     <cntrcd>RU</cntrcd>
@@ -25201,7 +25173,7 @@
     <dateout/>
   </row>
   <row>
-    <index>900</index>
+    <index>899</index>
     <bic>044525092</bic>
     <namep>Московский Филиал АО КБ "Модульбанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -25229,7 +25201,7 @@
     <dateout/>
   </row>
   <row>
-    <index>901</index>
+    <index>900</index>
     <bic>044525710</bic>
     <namep>АО КБ "АГРОПРОМКРЕДИТ"</namep>
     <cntrcd>RU</cntrcd>
@@ -25257,7 +25229,7 @@
     <dateout/>
   </row>
   <row>
-    <index>902</index>
+    <index>901</index>
     <bic>044525059</bic>
     <namep>ЦМРБанк (ООО)</namep>
     <cntrcd>RU</cntrcd>
@@ -25285,7 +25257,7 @@
     <dateout/>
   </row>
   <row>
-    <index>903</index>
+    <index>902</index>
     <bic>040407577</bic>
     <namep>Росбанк филиал Сибирь АО "ТБанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -25313,7 +25285,7 @@
     <dateout/>
   </row>
   <row>
-    <index>904</index>
+    <index>903</index>
     <bic>047003764</bic>
     <namep>ТУЛЬСКИЙ ФИЛИАЛ АБ "РОССИЯ"</namep>
     <cntrcd>RU</cntrcd>
@@ -25341,7 +25313,7 @@
     <dateout/>
   </row>
   <row>
-    <index>905</index>
+    <index>904</index>
     <bic>280000624</bic>
     <namep>Центральная избирательная комиссия Республики Башкортостан</namep>
     <cntrcd>RU</cntrcd>
@@ -25369,7 +25341,7 @@
     <dateout/>
   </row>
   <row>
-    <index>906</index>
+    <index>905</index>
     <bic>044030817</bic>
     <namep>Приозерский ф-л ПАО "Банк "Санкт-Петербург"</namep>
     <cntrcd>RU</cntrcd>
@@ -25397,7 +25369,7 @@
     <dateout/>
   </row>
   <row>
-    <index>907</index>
+    <index>906</index>
     <bic>044030505</bic>
     <namep>НКО АО ПРЦ</namep>
     <cntrcd>RU</cntrcd>
@@ -25425,7 +25397,7 @@
     <dateout/>
   </row>
   <row>
-    <index>908</index>
+    <index>907</index>
     <bic>044030831</bic>
     <namep>Ф.АКБ "ФОРА-БАНК" (АО) В Г.САНКТ-ПЕТЕРБУРГ</namep>
     <cntrcd>RU</cntrcd>
@@ -25453,7 +25425,7 @@
     <dateout/>
   </row>
   <row>
-    <index>909</index>
+    <index>908</index>
     <bic>044030303</bic>
     <namep>ООО НКО "МОБИЛЬНАЯ КАРТА"</namep>
     <cntrcd>RU</cntrcd>
@@ -25481,7 +25453,7 @@
     <dateout/>
   </row>
   <row>
-    <index>910</index>
+    <index>909</index>
     <bic>044030729</bic>
     <namep>САНКТ-ПЕТЕРБУРГСКИЙ ФИЛИАЛ ПАО "РОСДОРБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -25509,7 +25481,7 @@
     <dateout/>
   </row>
   <row>
-    <index>911</index>
+    <index>910</index>
     <bic>040349536</bic>
     <namep>КРАСНОДАРСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -25537,7 +25509,7 @@
     <dateout/>
   </row>
   <row>
-    <index>912</index>
+    <index>911</index>
     <bic>044030747</bic>
     <namep>АО "СЭБ БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -25565,7 +25537,7 @@
     <dateout/>
   </row>
   <row>
-    <index>913</index>
+    <index>912</index>
     <bic>044030757</bic>
     <namep>ПАО ФИНСТАР БАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -25593,7 +25565,7 @@
     <dateout/>
   </row>
   <row>
-    <index>914</index>
+    <index>913</index>
     <bic>044525521</bic>
     <namep>АО МОСОБЛБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -25621,7 +25593,7 @@
     <dateout/>
   </row>
   <row>
-    <index>915</index>
+    <index>914</index>
     <bic>044525550</bic>
     <namep>АО КБ "ЮНИСТРИМ"</namep>
     <cntrcd>RU</cntrcd>
@@ -25649,7 +25621,7 @@
     <dateout/>
   </row>
   <row>
-    <index>916</index>
+    <index>915</index>
     <bic>044525567</bic>
     <namep>АО "Тимер Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -25677,7 +25649,7 @@
     <dateout/>
   </row>
   <row>
-    <index>917</index>
+    <index>916</index>
     <bic>044525624</bic>
     <namep>АО "ИШБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -25705,7 +25677,7 @@
     <dateout/>
   </row>
   <row>
-    <index>918</index>
+    <index>917</index>
     <bic>044525630</bic>
     <namep>АО "Тойота Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -25733,7 +25705,7 @@
     <dateout/>
   </row>
   <row>
-    <index>919</index>
+    <index>918</index>
     <bic>044525346</bic>
     <namep>ООО КБ "СИНКО-БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -25761,7 +25733,7 @@
     <dateout/>
   </row>
   <row>
-    <index>920</index>
+    <index>919</index>
     <bic>044525674</bic>
     <namep>"Русьуниверсалбанк" (ООО)</namep>
     <cntrcd>RU</cntrcd>
@@ -25789,7 +25761,7 @@
     <dateout/>
   </row>
   <row>
-    <index>921</index>
+    <index>920</index>
     <bic>044525677</bic>
     <namep>АО "Яндекс Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -25817,7 +25789,7 @@
     <dateout/>
   </row>
   <row>
-    <index>922</index>
+    <index>921</index>
     <bic>044525683</bic>
     <namep>ООО КБ "Столичный Кредит"</namep>
     <cntrcd>RU</cntrcd>
@@ -25845,7 +25817,7 @@
     <dateout/>
   </row>
   <row>
-    <index>923</index>
+    <index>922</index>
     <bic>044525696</bic>
     <namep>НКО "МКС" (ООО)</namep>
     <cntrcd>RU</cntrcd>
@@ -25873,7 +25845,7 @@
     <dateout/>
   </row>
   <row>
-    <index>924</index>
+    <index>923</index>
     <bic>044525706</bic>
     <namep>ООО РНКО "Единая касса"</namep>
     <cntrcd>RU</cntrcd>
@@ -25901,7 +25873,7 @@
     <dateout/>
   </row>
   <row>
-    <index>925</index>
+    <index>924</index>
     <bic>044030755</bic>
     <namep>ПАО БАНК "АЛЕКСАНДРОВСКИЙ"</namep>
     <cntrcd>RU</cntrcd>
@@ -25929,7 +25901,7 @@
     <dateout/>
   </row>
   <row>
-    <index>926</index>
+    <index>925</index>
     <bic>044525517</bic>
     <namep>КБ "Новый век" (ООО)</namep>
     <cntrcd>RU</cntrcd>
@@ -25957,7 +25929,7 @@
     <dateout/>
   </row>
   <row>
-    <index>927</index>
+    <index>926</index>
     <bic>044525371</bic>
     <namep>АО "Банк ДАЛЕНА"</namep>
     <cntrcd>RU</cntrcd>
@@ -25985,7 +25957,7 @@
     <dateout/>
   </row>
   <row>
-    <index>928</index>
+    <index>927</index>
     <bic>040583100</bic>
     <namep>УФК по Приморскому краю</namep>
     <cntrcd>RU</cntrcd>
@@ -26013,7 +25985,7 @@
     <dateout/>
   </row>
   <row>
-    <index>929</index>
+    <index>928</index>
     <bic>100070026</bic>
     <namep>ГСБ РТ "Амонатбонк"</namep>
     <cntrcd>TJ</cntrcd>
@@ -26041,7 +26013,7 @@
     <dateout/>
   </row>
   <row>
-    <index>930</index>
+    <index>929</index>
     <bic>041081100</bic>
     <namep>УФК по Амурской области</namep>
     <cntrcd>RU</cntrcd>
@@ -26069,7 +26041,7 @@
     <dateout/>
   </row>
   <row>
-    <index>931</index>
+    <index>930</index>
     <bic>042581002</bic>
     <namep>ПУ БАНКА РОССИИ ЗЕЛЕНОГОРСКОЕ</namep>
     <cntrcd/>
@@ -26097,7 +26069,7 @@
     <dateout/>
   </row>
   <row>
-    <index>932</index>
+    <index>931</index>
     <bic>044582002</bic>
     <namep>ПУ БАНКА РОССИИ ЗАПАДНОЕ</namep>
     <cntrcd/>
@@ -26125,7 +26097,7 @@
     <dateout/>
   </row>
   <row>
-    <index>933</index>
+    <index>932</index>
     <bic>100070046</bic>
     <namep>ЗАО "Душанбе Сити Банк"</namep>
     <cntrcd>TJ</cntrcd>
@@ -26153,7 +26125,7 @@
     <dateout/>
   </row>
   <row>
-    <index>934</index>
+    <index>933</index>
     <bic>045081002</bic>
     <namep>ПУ БАНКА РОССИИ ИНСКОЕ</namep>
     <cntrcd/>
@@ -26181,7 +26153,7 @@
     <dateout/>
   </row>
   <row>
-    <index>935</index>
+    <index>934</index>
     <bic>040012002</bic>
     <namep>ПУ БАНКА РОССИИ N 03148</namep>
     <cntrcd/>
@@ -26209,7 +26181,7 @@
     <dateout/>
   </row>
   <row>
-    <index>936</index>
+    <index>935</index>
     <bic>040041002</bic>
     <namep>ПУ БАНКА РОССИИ N 10513</namep>
     <cntrcd/>
@@ -26237,7 +26209,7 @@
     <dateout/>
   </row>
   <row>
-    <index>937</index>
+    <index>936</index>
     <bic>042780002</bic>
     <namep>ПУ БАНКА РОССИИ БАЛТИЙСКОЕ</namep>
     <cntrcd/>
@@ -26265,7 +26237,7 @@
     <dateout/>
   </row>
   <row>
-    <index>938</index>
+    <index>937</index>
     <bic>040047002</bic>
     <namep>ПУ БАНКА РОССИИ N 64106</namep>
     <cntrcd/>
@@ -26293,7 +26265,7 @@
     <dateout/>
   </row>
   <row>
-    <index>939</index>
+    <index>938</index>
     <bic>044030312</bic>
     <namep>РНКО ЦИКЛ (АО)</namep>
     <cntrcd>RU</cntrcd>
@@ -26321,7 +26293,7 @@
     <dateout/>
   </row>
   <row>
-    <index>940</index>
+    <index>939</index>
     <bic>043207612</bic>
     <namep>КЕМЕРОВСКОЕ ОТДЕЛЕНИЕ N8615 ПАО СБЕРБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -26349,7 +26321,7 @@
     <dateout/>
   </row>
   <row>
-    <index>941</index>
+    <index>940</index>
     <bic>044525204</bic>
     <namep>АО АКБ "МОСНАРБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -26377,7 +26349,7 @@
     <dateout/>
   </row>
   <row>
-    <index>942</index>
+    <index>941</index>
     <bic>045209701</bic>
     <namep>ГК АСВ конкурсный управляющий АО "Эксперт Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -26405,7 +26377,7 @@
     <dateout/>
   </row>
   <row>
-    <index>943</index>
+    <index>942</index>
     <bic>045209703</bic>
     <namep>КУ АО "Мираф-Банк" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -26433,7 +26405,7 @@
     <dateout/>
   </row>
   <row>
-    <index>944</index>
+    <index>943</index>
     <bic>045209713</bic>
     <namep>КУ БАНК "СИБЭС" (АО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -26461,7 +26433,7 @@
     <dateout/>
   </row>
   <row>
-    <index>945</index>
+    <index>944</index>
     <bic>045402704</bic>
     <namep>ФИЛИАЛ "БАНКА ЗАРЕЧЬЕ" (АО) В Г. ОРЛЕ</namep>
     <cntrcd>RU</cntrcd>
@@ -26489,7 +26461,7 @@
     <dateout/>
   </row>
   <row>
-    <index>946</index>
+    <index>945</index>
     <bic>044525192</bic>
     <namep>АО РОСЭКСИМБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -26517,7 +26489,7 @@
     <dateout/>
   </row>
   <row>
-    <index>947</index>
+    <index>946</index>
     <bic>045402719</bic>
     <namep>КУ Банк "ЦЕРИХ" (ЗАО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -26545,7 +26517,7 @@
     <dateout/>
   </row>
   <row>
-    <index>948</index>
+    <index>947</index>
     <bic>047475001</bic>
     <namep>ОКЦ № 10 ЮГУ Банка России</namep>
     <cntrcd/>
@@ -26573,7 +26545,7 @@
     <dateout/>
   </row>
   <row>
-    <index>949</index>
+    <index>948</index>
     <bic>049082101</bic>
     <namep>УФК по Чеченской Республике</namep>
     <cntrcd>RU</cntrcd>
@@ -26601,7 +26573,7 @@
     <dateout/>
   </row>
   <row>
-    <index>950</index>
+    <index>949</index>
     <bic>042007677</bic>
     <namep>ВОРОНЕЖСКИЙ ФИЛИАЛ АБ "РОССИЯ"</namep>
     <cntrcd>RU</cntrcd>
@@ -26629,7 +26601,7 @@
     <dateout/>
   </row>
   <row>
-    <index>951</index>
+    <index>950</index>
     <bic>048142744</bic>
     <namep>Ф-л Азиатско-Тихоокеанский Банк АО г.Улан-Удэ</namep>
     <cntrcd>RU</cntrcd>
@@ -26657,7 +26629,7 @@
     <dateout/>
   </row>
   <row>
-    <index>952</index>
+    <index>951</index>
     <bic>042520840</bic>
     <namep>ООО "КРОНА-БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -26685,7 +26657,7 @@
     <dateout/>
   </row>
   <row>
-    <index>953</index>
+    <index>952</index>
     <bic>045004701</bic>
     <namep>НОВОСИБИРСКИЙ ФИЛИАЛ АБ "РОССИЯ"</namep>
     <cntrcd>RU</cntrcd>
@@ -26713,7 +26685,7 @@
     <dateout/>
   </row>
   <row>
-    <index>954</index>
+    <index>953</index>
     <bic>245011072</bic>
     <namep>ГК "АСВ", АСВ.РФ</namep>
     <cntrcd>RU</cntrcd>
@@ -26741,7 +26713,7 @@
     <dateout/>
   </row>
   <row>
-    <index>955</index>
+    <index>954</index>
     <bic>043601811</bic>
     <namep>ООО "ЗЕМСКИЙ БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -26769,7 +26741,7 @@
     <dateout/>
   </row>
   <row>
-    <index>956</index>
+    <index>955</index>
     <bic>044525435</bic>
     <namep>КБ "Максима" (ООО)</namep>
     <cntrcd>RU</cntrcd>
@@ -26797,7 +26769,7 @@
     <dateout/>
   </row>
   <row>
-    <index>957</index>
+    <index>956</index>
     <bic>042520872</bic>
     <namep>КБ "Байкалкредобанк" (АО)</namep>
     <cntrcd>RU</cntrcd>
@@ -26825,7 +26797,7 @@
     <dateout/>
   </row>
   <row>
-    <index>958</index>
+    <index>957</index>
     <bic>044525148</bic>
     <namep>АО Банк Инго</namep>
     <cntrcd>RU</cntrcd>
@@ -26853,7 +26825,7 @@
     <dateout/>
   </row>
   <row>
-    <index>959</index>
+    <index>958</index>
     <bic>041280103</bic>
     <namep>УФК по Астраханской области</namep>
     <cntrcd>RU</cntrcd>
@@ -26881,7 +26853,7 @@
     <dateout/>
   </row>
   <row>
-    <index>960</index>
+    <index>959</index>
     <bic>047681100</bic>
     <namep>УФК по Забайкальскому краю</namep>
     <cntrcd>RU</cntrcd>
@@ -26909,7 +26881,7 @@
     <dateout/>
   </row>
   <row>
-    <index>961</index>
+    <index>960</index>
     <bic>046579100</bic>
     <namep>УФК по Свердловской области</namep>
     <cntrcd>RU</cntrcd>
@@ -26937,7 +26909,7 @@
     <dateout/>
   </row>
   <row>
-    <index>962</index>
+    <index>961</index>
     <bic>278000688</bic>
     <namep>ИКМО</namep>
     <cntrcd>RU</cntrcd>
@@ -26965,7 +26937,7 @@
     <dateout/>
   </row>
   <row>
-    <index>963</index>
+    <index>962</index>
     <bic>222000300</bic>
     <namep>избирательная комиссия Нижегородской области</namep>
     <cntrcd>RU</cntrcd>
@@ -26993,7 +26965,7 @@
     <dateout/>
   </row>
   <row>
-    <index>964</index>
+    <index>963</index>
     <bic>046489101</bic>
     <namep>УФК по Сахалинской области</namep>
     <cntrcd>RU</cntrcd>
@@ -27021,7 +26993,7 @@
     <dateout/>
   </row>
   <row>
-    <index>965</index>
+    <index>964</index>
     <bic>049205878</bic>
     <namep>Ликвидатор АО "Автоградбанк" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -27049,7 +27021,7 @@
     <dateout/>
   </row>
   <row>
-    <index>966</index>
+    <index>965</index>
     <bic>004525987</bic>
     <namep>УФК ПО МОСКОВСКОЙ ОБЛАСТИ</namep>
     <cntrcd>RU</cntrcd>
@@ -27077,7 +27049,7 @@
     <dateout/>
   </row>
   <row>
-    <index>967</index>
+    <index>966</index>
     <bic>019205400</bic>
     <namep>УФК по Республике Татарстан</namep>
     <cntrcd>RU</cntrcd>
@@ -27105,7 +27077,7 @@
     <dateout/>
   </row>
   <row>
-    <index>968</index>
+    <index>967</index>
     <bic>245001229</bic>
     <namep>Международный банк реконструкции и развития</namep>
     <cntrcd>US</cntrcd>
@@ -27133,7 +27105,7 @@
     <dateout/>
   </row>
   <row>
-    <index>969</index>
+    <index>968</index>
     <bic>245001228</bic>
     <namep>МЕЖДУНАРОДНЫЙ ВАЛЮТНЫЙ ФОНД</namep>
     <cntrcd>US</cntrcd>
@@ -27161,7 +27133,7 @@
     <dateout/>
   </row>
   <row>
-    <index>970</index>
+    <index>969</index>
     <bic>044501050</bic>
     <namep>Центральный банк Мьянмы</namep>
     <cntrcd>MM</cntrcd>
@@ -27189,7 +27161,7 @@
     <dateout/>
   </row>
   <row>
-    <index>971</index>
+    <index>970</index>
     <bic>044501051</bic>
     <namep>Центральный банк Исламской Республики Иран</namep>
     <cntrcd>IR</cntrcd>
@@ -27217,7 +27189,7 @@
     <dateout/>
   </row>
   <row>
-    <index>972</index>
+    <index>971</index>
     <bic>016081973</bic>
     <namep>Федеральное казначейство</namep>
     <cntrcd>RU</cntrcd>
@@ -27245,7 +27217,7 @@
     <dateout/>
   </row>
   <row>
-    <index>973</index>
+    <index>972</index>
     <bic>200000405</bic>
     <namep>Новый банк развития</namep>
     <cntrcd>CN</cntrcd>
@@ -27273,7 +27245,7 @@
     <dateout/>
   </row>
   <row>
-    <index>974</index>
+    <index>973</index>
     <bic>000816041</bic>
     <namep>УФК по Хабаровскому краю</namep>
     <cntrcd>RU</cntrcd>
@@ -27301,7 +27273,7 @@
     <dateout/>
   </row>
   <row>
-    <index>975</index>
+    <index>974</index>
     <bic>048073770</bic>
     <namep>ФИЛИАЛ ПАО "БАНК УРАЛСИБ" В Г.УФА</namep>
     <cntrcd>RU</cntrcd>
@@ -27329,7 +27301,7 @@
     <dateout/>
   </row>
   <row>
-    <index>976</index>
+    <index>975</index>
     <bic>044525094</bic>
     <namep>Московский филиал "БАНК СГБ"</namep>
     <cntrcd>RU</cntrcd>
@@ -27357,7 +27329,7 @@
     <dateout/>
   </row>
   <row>
-    <index>977</index>
+    <index>976</index>
     <bic>044030752</bic>
     <namep>САНКТ-ПЕТЕРБУРГСКИЙ ФИЛИАЛ "БАНК СГБ"</namep>
     <cntrcd>RU</cntrcd>
@@ -27385,7 +27357,7 @@
     <dateout/>
   </row>
   <row>
-    <index>978</index>
+    <index>977</index>
     <bic>049205931</bic>
     <namep>ГК "АСВ" - КУ ООО КБ "Камский горизонт"</namep>
     <cntrcd>RU</cntrcd>
@@ -27413,7 +27385,7 @@
     <dateout/>
   </row>
   <row>
-    <index>979</index>
+    <index>978</index>
     <bic>245001961</bic>
     <namep>Небанковская кредитная организация-центральный контрагент "Национальный Клиринговый Центр" (Акционерное общество)</namep>
     <cntrcd>RU</cntrcd>
@@ -27441,7 +27413,7 @@
     <dateout/>
   </row>
   <row>
-    <index>980</index>
+    <index>979</index>
     <bic>245011006</bic>
     <namep>Акционерное общество "Национальная система платежных карт"</namep>
     <cntrcd>RU</cntrcd>
@@ -27469,7 +27441,7 @@
     <dateout/>
   </row>
   <row>
-    <index>981</index>
+    <index>980</index>
     <bic>040702725</bic>
     <namep>ООО "РУСБС"</namep>
     <cntrcd>RU</cntrcd>
@@ -27497,7 +27469,7 @@
     <dateout/>
   </row>
   <row>
-    <index>982</index>
+    <index>981</index>
     <bic>044371122</bic>
     <namep>Луганский ф-л ПАО "Банк ПСБ"</namep>
     <cntrcd>RU</cntrcd>
@@ -27525,7 +27497,7 @@
     <dateout/>
   </row>
   <row>
-    <index>983</index>
+    <index>982</index>
     <bic>043510135</bic>
     <namep>Крымский ф-л ПАО "Банк ПСБ"</namep>
     <cntrcd>RU</cntrcd>
@@ -27553,7 +27525,7 @@
     <dateout/>
   </row>
   <row>
-    <index>984</index>
+    <index>983</index>
     <bic>046015066</bic>
     <namep>Ф-Л АО АКБ "НОВИКОМБАНК" В Г.РОСТОВЕ-НА-ДОНУ</namep>
     <cntrcd>RU</cntrcd>
@@ -27581,7 +27553,7 @@
     <dateout/>
   </row>
   <row>
-    <index>985</index>
+    <index>984</index>
     <bic>046015999</bic>
     <namep>ФИЛИАЛ БАНКА ВТБ (ПАО) В Г. РОСТОВЕ-НА-ДОНУ</namep>
     <cntrcd>RU</cntrcd>
@@ -27609,7 +27581,7 @@
     <dateout/>
   </row>
   <row>
-    <index>986</index>
+    <index>985</index>
     <bic>046015078</bic>
     <namep>ООО "ЗЕМКОМБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -27637,7 +27609,7 @@
     <dateout/>
   </row>
   <row>
-    <index>987</index>
+    <index>986</index>
     <bic>046015946</bic>
     <namep>АО "Таганрогбанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -27665,7 +27637,7 @@
     <dateout/>
   </row>
   <row>
-    <index>988</index>
+    <index>987</index>
     <bic>046015804</bic>
     <namep>ПАО "ДОНКОМБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -27693,7 +27665,7 @@
     <dateout/>
   </row>
   <row>
-    <index>989</index>
+    <index>988</index>
     <bic>046015718</bic>
     <namep>МКБ "Дон-Тексбанк" ООО</namep>
     <cntrcd>RU</cntrcd>
@@ -27721,7 +27693,7 @@
     <dateout/>
   </row>
   <row>
-    <index>990</index>
+    <index>989</index>
     <bic>046015081</bic>
     <namep>РОСТОВСКИЙ ФИЛИАЛ АО ЮНИКРЕДИТ БАНКА</namep>
     <cntrcd>RU</cntrcd>
@@ -27749,7 +27721,7 @@
     <dateout/>
   </row>
   <row>
-    <index>991</index>
+    <index>990</index>
     <bic>046015336</bic>
     <namep>ФМКБ "Дон-Тексбанк" ООО в г. Новошахтинске</namep>
     <cntrcd>RU</cntrcd>
@@ -27777,7 +27749,7 @@
     <dateout/>
   </row>
   <row>
-    <index>992</index>
+    <index>991</index>
     <bic>046015211</bic>
     <namep>РОСТОВСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -27805,7 +27777,7 @@
     <dateout/>
   </row>
   <row>
-    <index>993</index>
+    <index>992</index>
     <bic>049205702</bic>
     <namep>Филиал "Приволжский" ПАО Банк ЗЕНИТ</namep>
     <cntrcd>RU</cntrcd>
@@ -27833,7 +27805,7 @@
     <dateout/>
   </row>
   <row>
-    <index>994</index>
+    <index>993</index>
     <bic>042202727</bic>
     <namep>ПАО КОМБАНК "ХИМИК"</namep>
     <cntrcd>RU</cntrcd>
@@ -27861,7 +27833,7 @@
     <dateout/>
   </row>
   <row>
-    <index>995</index>
+    <index>994</index>
     <bic>042202846</bic>
     <namep>НИЖЕГОРОДСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -27889,7 +27861,7 @@
     <dateout/>
   </row>
   <row>
-    <index>996</index>
+    <index>995</index>
     <bic>042202847</bic>
     <namep>Поволжский филиал АО "Райффайзенбанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -27917,7 +27889,7 @@
     <dateout/>
   </row>
   <row>
-    <index>997</index>
+    <index>996</index>
     <bic>042202863</bic>
     <namep>ФИЛИАЛ АО АКБ "НОВИКОМБАНК" В Г.Н.НОВГОРОДЕ</namep>
     <cntrcd>RU</cntrcd>
@@ -27945,7 +27917,7 @@
     <dateout/>
   </row>
   <row>
-    <index>998</index>
+    <index>997</index>
     <bic>042202886</bic>
     <namep>НИЖЕГОРОДСКИЙ Ф-Л ПАО АКБ "МЕТАЛЛИНВЕСТБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -27973,7 +27945,7 @@
     <dateout/>
   </row>
   <row>
-    <index>999</index>
+    <index>998</index>
     <bic>042202906</bic>
     <namep>Банк "Йошкар-Ола" (ПАО)</namep>
     <cntrcd>RU</cntrcd>
@@ -28001,7 +27973,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1000</index>
+    <index>999</index>
     <bic>042202731</bic>
     <namep>АО КОМБАНК "АРЗАМАС"</namep>
     <cntrcd>RU</cntrcd>
@@ -28029,7 +28001,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1001</index>
+    <index>1000</index>
     <bic>042202799</bic>
     <namep>НИЖЕГОРОДСКИЙ ФИЛИАЛ АО ЮНИКРЕДИТ БАНКА</namep>
     <cntrcd>RU</cntrcd>
@@ -28057,7 +28029,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1002</index>
+    <index>1001</index>
     <bic>047308813</bic>
     <namep>АО БАНК "ВЕНЕЦ"</namep>
     <cntrcd>RU</cntrcd>
@@ -28085,7 +28057,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1003</index>
+    <index>1002</index>
     <bic>046015860</bic>
     <namep>ПАО КБ "СЕЛЬМАШБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -28113,7 +28085,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1004</index>
+    <index>1003</index>
     <bic>046015913</bic>
     <namep>ФМКБ "ДОН-ТЕКСБАНК"ООО В Г.РОСТОВЕ-НА-ДОНУ</namep>
     <cntrcd>RU</cntrcd>
@@ -28141,7 +28113,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1005</index>
+    <index>1004</index>
     <bic>049033758</bic>
     <namep>АО "Классик Эконом Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -28169,7 +28141,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1006</index>
+    <index>1005</index>
     <bic>049033746</bic>
     <namep>КУ ПАО АКБ "1БАНК" ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -28197,7 +28169,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1007</index>
+    <index>1006</index>
     <bic>049033764</bic>
     <namep>КУ АКБ "БРР" (ОАО) ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -28225,7 +28197,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1008</index>
+    <index>1007</index>
     <bic>049033780</bic>
     <namep>КУ ИАБ "ДИГ-БАНК" (ОАО) ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -28253,7 +28225,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1009</index>
+    <index>1008</index>
     <bic>013510002</bic>
     <namep>УФК по Республике Крым</namep>
     <cntrcd>RU</cntrcd>
@@ -28281,7 +28253,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1010</index>
+    <index>1009</index>
     <bic>049033199</bic>
     <namep>Национальный банк Республики Южная Осетия</namep>
     <cntrcd>OS</cntrcd>
@@ -28309,7 +28281,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1011</index>
+    <index>1010</index>
     <bic>040702763</bic>
     <namep>ФИЛИАЛ ПАО "БАНК УРАЛСИБ" В Г. СТАВРОПОЛЬ</namep>
     <cntrcd>RU</cntrcd>
@@ -28337,7 +28309,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1012</index>
+    <index>1011</index>
     <bic>040702734</bic>
     <namep>ФИЛИАЛ №4 ПАО КБ "ЦЕНТР-ИНВЕСТ"</namep>
     <cntrcd>RU</cntrcd>
@@ -28365,7 +28337,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1013</index>
+    <index>1012</index>
     <bic>041203715</bic>
     <namep>АО ЕАТПБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -28393,7 +28365,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1014</index>
+    <index>1013</index>
     <bic>041203602</bic>
     <namep>АСТРАХАНСКОЕ ОТДЕЛЕНИЕ N8625 ПАО СБЕРБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -28421,7 +28393,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1015</index>
+    <index>1014</index>
     <bic>011203901</bic>
     <namep>УФК по Астраханской области</namep>
     <cntrcd>RU</cntrcd>
@@ -28449,7 +28421,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1016</index>
+    <index>1015</index>
     <bic>041203726</bic>
     <namep>КУ ПАО АГРОИНКОМБАНК-ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -28477,7 +28449,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1017</index>
+    <index>1016</index>
     <bic>042202841</bic>
     <namep>ПРИВОЛЖСКИЙ ФИЛИАЛ АО "БАНК ИНТЕЗА"</namep>
     <cntrcd>RU</cntrcd>
@@ -28505,7 +28477,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1018</index>
+    <index>1017</index>
     <bic>043304705</bic>
     <namep>ФИЛИАЛ БАНКА ВТБ (ПАО) В Г. КИРОВЕ</namep>
     <cntrcd>RU</cntrcd>
@@ -28533,7 +28505,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1019</index>
+    <index>1018</index>
     <bic>043304757</bic>
     <namep>АО "ПЕРВЫЙ ДОРТРАНСБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -28561,7 +28533,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1020</index>
+    <index>1019</index>
     <bic>049205800</bic>
     <namep>АО "ИК Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -28589,7 +28561,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1021</index>
+    <index>1020</index>
     <bic>049205844</bic>
     <namep>ООО КБЭР "Банк Казани"</namep>
     <cntrcd>RU</cntrcd>
@@ -28617,7 +28589,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1022</index>
+    <index>1021</index>
     <bic>049205919</bic>
     <namep>ООО "АЛТЫНБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -28645,7 +28617,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1023</index>
+    <index>1022</index>
     <bic>049205795</bic>
     <namep>ООО "АвтоКредитБанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -28673,7 +28645,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1024</index>
+    <index>1023</index>
     <bic>040702793</bic>
     <namep>ФИЛИАЛ АКБ "ФОРА-БАНК" (АО) В Г. СТАВРОПОЛЬ</namep>
     <cntrcd>RU</cntrcd>
@@ -28701,7 +28673,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1025</index>
+    <index>1024</index>
     <bic>019690001</bic>
     <namep>УФК по Чеченской Республике</namep>
     <cntrcd>RU</cntrcd>
@@ -28729,7 +28701,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1026</index>
+    <index>1025</index>
     <bic>042368903</bic>
     <namep>УФК по Запорожской области</namep>
     <cntrcd>RU</cntrcd>
@@ -28757,7 +28729,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1027</index>
+    <index>1026</index>
     <bic>049690719</bic>
     <namep>ЧЕЧЕНСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -28785,7 +28757,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1028</index>
+    <index>1027</index>
     <bic>010349101</bic>
     <namep>УФК по Краснодарскому краю</namep>
     <cntrcd>RU</cntrcd>
@@ -28813,7 +28785,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1029</index>
+    <index>1028</index>
     <bic>040349715</bic>
     <namep>КУ БАНК "ПЕРВОМАЙСКИЙ" (ПАО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -28841,7 +28813,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1030</index>
+    <index>1029</index>
     <bic>040349772</bic>
     <namep>КУ ПАО "ИДЕЯ БАНК" - ГК АСВ</namep>
     <cntrcd>RU</cntrcd>
@@ -28869,7 +28841,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1031</index>
+    <index>1030</index>
     <bic>046015761</bic>
     <namep>КУ ПАО "ДОНХЛЕББАНК"- ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -28897,7 +28869,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1032</index>
+    <index>1031</index>
     <bic>046015846</bic>
     <namep>КУ ОАО КБ "Максимум" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -28925,7 +28897,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1033</index>
+    <index>1032</index>
     <bic>046015872</bic>
     <namep>КУ ООО КБ "Донинвест" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -28953,7 +28925,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1034</index>
+    <index>1033</index>
     <bic>046015961</bic>
     <namep>КУ ООО КБ "Кредит Экспресс" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -28981,7 +28953,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1035</index>
+    <index>1034</index>
     <bic>044584002</bic>
     <namep>ПУ БАНКА РОССИИ ОСТОЖЕНСКОЕ</namep>
     <cntrcd/>
@@ -29009,7 +28981,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1036</index>
+    <index>1035</index>
     <bic>041126002</bic>
     <namep>ПУ БАНКА РОССИИ ЛЕНИНСКОЕ</namep>
     <cntrcd/>
@@ -29037,7 +29009,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1037</index>
+    <index>1036</index>
     <bic>100070047</bic>
     <namep>ООО МДО "Эмин Сармоя"</namep>
     <cntrcd>TJ</cntrcd>
@@ -29065,7 +29037,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1038</index>
+    <index>1037</index>
     <bic>044674100</bic>
     <namep>УФК по Московской области</namep>
     <cntrcd>RU</cntrcd>
@@ -29093,7 +29065,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1039</index>
+    <index>1038</index>
     <bic>013601205</bic>
     <namep>УФК по Самарской области</namep>
     <cntrcd>RU</cntrcd>
@@ -29121,7 +29093,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1040</index>
+    <index>1039</index>
     <bic>044525619</bic>
     <namep>ООО "Пихта Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -29149,7 +29121,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1041</index>
+    <index>1040</index>
     <bic>040349722</bic>
     <namep>КБ "КУБАНЬ КРЕДИТ" ООО</namep>
     <cntrcd>RU</cntrcd>
@@ -29177,7 +29149,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1042</index>
+    <index>1041</index>
     <bic>049205703</bic>
     <namep>АО "ТАТСОЦБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -29205,7 +29177,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1043</index>
+    <index>1042</index>
     <bic>045773873</bic>
     <namep>ПЕРМСКИЙ ФИЛИАЛ АО ЮНИКРЕДИТ БАНКА</namep>
     <cntrcd>RU</cntrcd>
@@ -29233,7 +29205,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1044</index>
+    <index>1043</index>
     <bic>045773897</bic>
     <namep>ПЕРМСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -29261,7 +29233,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1045</index>
+    <index>1044</index>
     <bic>042157106</bic>
     <namep>Донецкий ф-л ПАО "Банк ПСБ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29289,7 +29261,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1046</index>
+    <index>1045</index>
     <bic>040349789</bic>
     <namep>ООО КБ "ГТ БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -29317,7 +29289,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1047</index>
+    <index>1046</index>
     <bic>200000154</bic>
     <namep>ИК ДНР</namep>
     <cntrcd>RU</cntrcd>
@@ -29345,7 +29317,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1048</index>
+    <index>1047</index>
     <bic>042157901</bic>
     <namep>УФК по Донецкой Народной Республике</namep>
     <cntrcd>RU</cntrcd>
@@ -29373,7 +29345,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1049</index>
+    <index>1048</index>
     <bic>048702722</bic>
     <namep>"Северный Народный Банк" (АО) Ф-л в г. Усинск</namep>
     <cntrcd>RU</cntrcd>
@@ -29401,7 +29373,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1050</index>
+    <index>1049</index>
     <bic>048702730</bic>
     <namep>"Северный Народный Банк" (АО) Ф-л в г. Ухта</namep>
     <cntrcd>RU</cntrcd>
@@ -29429,7 +29401,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1051</index>
+    <index>1050</index>
     <bic>018702501</bic>
     <namep>УФК по Республике Коми</namep>
     <cntrcd>RU</cntrcd>
@@ -29457,7 +29429,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1052</index>
+    <index>1051</index>
     <bic>211000237</bic>
     <namep>Избирательная комиссия Ненецкого автономного округа</namep>
     <cntrcd>RU</cntrcd>
@@ -29485,7 +29457,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1053</index>
+    <index>1052</index>
     <bic>041806647</bic>
     <namep>ВОЛГОГРАДСКОЕ ОТДЕЛЕНИЕ №8621 ПАО СБЕРБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -29513,7 +29485,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1054</index>
+    <index>1053</index>
     <bic>044525470</bic>
     <namep>АО "СМБСР Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -29541,7 +29513,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1055</index>
+    <index>1054</index>
     <bic>044525502</bic>
     <namep>"Банк "МБА-МОСКВА" ООО</namep>
     <cntrcd>RU</cntrcd>
@@ -29569,7 +29541,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1056</index>
+    <index>1055</index>
     <bic>044525488</bic>
     <namep>ООО "Унифондбанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -29597,7 +29569,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1057</index>
+    <index>1056</index>
     <bic>044525381</bic>
     <namep>КУ ООО КБ "ЛАЙТБАНК" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29625,7 +29597,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1058</index>
+    <index>1057</index>
     <bic>044525391</bic>
     <namep>КУ ООО КБ "МОНОЛИТ" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29653,7 +29625,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1059</index>
+    <index>1058</index>
     <bic>044525397</bic>
     <namep>КУ ОАО "ЮНИКОРБАНК" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29681,7 +29653,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1060</index>
+    <index>1059</index>
     <bic>044525398</bic>
     <namep>КУ ООО "ВИТАС БАНК" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29709,7 +29681,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1061</index>
+    <index>1060</index>
     <bic>044525421</bic>
     <namep>КУ КБ "МСБ" (ООО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29737,7 +29709,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1062</index>
+    <index>1061</index>
     <bic>044525429</bic>
     <namep>КУ КБ "ГАГАРИНСКИЙ" (АО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29765,7 +29737,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1063</index>
+    <index>1062</index>
     <bic>044525431</bic>
     <namep>КУ ОАО БАНК "НАРОДНЫЙ КРЕДИТ" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29793,7 +29765,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1064</index>
+    <index>1063</index>
     <bic>044525433</bic>
     <namep>КУ КБ "ЕВРОСТАНДАРТ" (ООО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29821,7 +29793,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1065</index>
+    <index>1064</index>
     <bic>044525434</bic>
     <namep>КУ ПАО БАНК "ЮГРА" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29849,7 +29821,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1066</index>
+    <index>1065</index>
     <bic>044525447</bic>
     <namep>КУ ООО КБ "БАНК БФТ" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29877,7 +29849,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1067</index>
+    <index>1066</index>
     <bic>044525445</bic>
     <namep>КУ КБ "ИНВЕСТИЦИОННЫЙ СОЮЗ" (ООО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29905,7 +29877,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1068</index>
+    <index>1067</index>
     <bic>044525455</bic>
     <namep>КУ ООО "ВНЕШПРОМБАНК" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29933,7 +29905,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1069</index>
+    <index>1068</index>
     <bic>044525484</bic>
     <namep>КУ ПАО КБ "ЕВРОСИТИБАНК" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29961,7 +29933,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1070</index>
+    <index>1069</index>
     <bic>044525477</bic>
     <namep>КУ БАНК "НАВИГАТОР" (ОАО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -29989,7 +29961,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1071</index>
+    <index>1070</index>
     <bic>044525501</bic>
     <namep>КУ БАНК "КРЕДИТ-МОСКВА" (ПАО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -30017,7 +29989,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1072</index>
+    <index>1071</index>
     <bic>044584100</bic>
     <namep>УФК по г. Москве</namep>
     <cntrcd>RU</cntrcd>
@@ -30045,7 +30017,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1073</index>
+    <index>1072</index>
     <bic>044080104</bic>
     <namep>УФК по г. Санкт-Петербургу</namep>
     <cntrcd>RU</cntrcd>
@@ -30073,7 +30045,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1074</index>
+    <index>1073</index>
     <bic>040583002</bic>
     <namep>ПУ БАНКА РОССИИ ПРИБРЕЖНОЕ</namep>
     <cntrcd/>
@@ -30101,7 +30073,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1075</index>
+    <index>1074</index>
     <bic>040001002</bic>
     <namep>ПУ БАНКА РОССИИ N 43192</namep>
     <cntrcd/>
@@ -30129,7 +30101,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1076</index>
+    <index>1075</index>
     <bic>040002002</bic>
     <namep>ПУ БАНКА РОССИИ N 43197</namep>
     <cntrcd/>
@@ -30157,7 +30129,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1077</index>
+    <index>1076</index>
     <bic>048270002</bic>
     <namep>ПУ БАНКА РОССИИ МАТВЕЕВСКОЕ</namep>
     <cntrcd/>
@@ -30185,7 +30157,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1078</index>
+    <index>1077</index>
     <bic>044584101</bic>
     <namep>Межрегиональное операционное УФК</namep>
     <cntrcd>RU</cntrcd>
@@ -30213,7 +30185,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1079</index>
+    <index>1078</index>
     <bic>040053002</bic>
     <namep>ПУ Банка России № 82466</namep>
     <cntrcd/>
@@ -30241,7 +30213,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1080</index>
+    <index>1079</index>
     <bic>044525308</bic>
     <namep>ООО "Инбанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -30269,7 +30241,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1081</index>
+    <index>1080</index>
     <bic>045004724</bic>
     <namep>Читинский РФ АО "Россельхозбанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -30297,7 +30269,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1082</index>
+    <index>1081</index>
     <bic>042202891</bic>
     <namep>ФИЛИАЛ АКБ "СЛАВИЯ" (АО) В Г. НИЖНИЙ НОВГОРОД</namep>
     <cntrcd>RU</cntrcd>
@@ -30325,7 +30297,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1083</index>
+    <index>1082</index>
     <bic>044525453</bic>
     <namep>"Вэйбанк" АО</namep>
     <cntrcd>RU</cntrcd>
@@ -30353,7 +30325,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1084</index>
+    <index>1083</index>
     <bic>100070044</bic>
     <namep>КБ "Амра-банк" (ООО)</namep>
     <cntrcd>AB</cntrcd>
@@ -30381,7 +30353,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1085</index>
+    <index>1084</index>
     <bic>011117401</bic>
     <namep>УФК по Архангельской области и Ненецкому автономному округу</namep>
     <cntrcd>RU</cntrcd>
@@ -30409,7 +30381,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1086</index>
+    <index>1085</index>
     <bic>046311755</bic>
     <namep>ООО БАНК "САРАТОВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -30437,7 +30409,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1087</index>
+    <index>1086</index>
     <bic>046311887</bic>
     <namep>САРАТОВСКИЙ ФИЛИАЛ ПАО "МЕТКОМБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -30465,7 +30437,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1088</index>
+    <index>1087</index>
     <bic>263000258</bic>
     <namep>Избирательная комиссия Саратовской области</namep>
     <cntrcd>RU</cntrcd>
@@ -30493,7 +30465,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1089</index>
+    <index>1088</index>
     <bic>016311121</bic>
     <namep>УФК по Саратовской области</namep>
     <cntrcd>RU</cntrcd>
@@ -30521,7 +30493,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1090</index>
+    <index>1089</index>
     <bic>044525979</bic>
     <namep>АО КБ "Модульбанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -30549,7 +30521,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1091</index>
+    <index>1090</index>
     <bic>040053194</bic>
     <namep>Межрегиональное операционное управление Федерального казначейства</namep>
     <cntrcd>RU</cntrcd>
@@ -30577,7 +30549,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1092</index>
+    <index>1091</index>
     <bic>040052193</bic>
     <namep>Межрегиональное операционное управление Федерального казначейства</namep>
     <cntrcd>RU</cntrcd>
@@ -30605,7 +30577,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1093</index>
+    <index>1092</index>
     <bic>040054196</bic>
     <namep>Межрегиональное операционное управление Федерального казначейства</namep>
     <cntrcd>RU</cntrcd>
@@ -30633,7 +30605,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1094</index>
+    <index>1093</index>
     <bic>046080102</bic>
     <namep>Межрегиональное операционное управление Федерального казначейства</namep>
     <cntrcd>RU</cntrcd>
@@ -30661,7 +30633,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1095</index>
+    <index>1094</index>
     <bic>046709112</bic>
     <namep>Межрегиональное операционное управление Федерального казначейства</namep>
     <cntrcd>RU</cntrcd>
@@ -30689,7 +30661,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1096</index>
+    <index>1095</index>
     <bic>040051194</bic>
     <namep>Межрегиональное операционное управление Федерального казначейства</namep>
     <cntrcd>RU</cntrcd>
@@ -30717,7 +30689,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1097</index>
+    <index>1096</index>
     <bic>252000078</bic>
     <namep>Избирательная комиссия Омской области</namep>
     <cntrcd>RU</cntrcd>
@@ -30745,7 +30717,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1098</index>
+    <index>1097</index>
     <bic>044525103</bic>
     <namep>КУ ООО КБ Центрально-Европейский Банк-ГК АСВ</namep>
     <cntrcd>RU</cntrcd>
@@ -30773,7 +30745,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1099</index>
+    <index>1098</index>
     <bic>044525847</bic>
     <namep>ГК "АСВ"- КУ КБ "БДБ" (ООО)</namep>
     <cntrcd>RU</cntrcd>
@@ -30801,7 +30773,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1100</index>
+    <index>1099</index>
     <bic>044525772</bic>
     <namep>КУ АО КБ "СЕВЕРНЫЙ КРЕДИТ" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -30829,7 +30801,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1101</index>
+    <index>1100</index>
     <bic>044525834</bic>
     <namep>КУ АО "ВОЛОГДАБАНК"-ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -30857,7 +30829,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1102</index>
+    <index>1101</index>
     <bic>044525671</bic>
     <namep>КУ АО "Промэнергобанк" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -30885,7 +30857,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1103</index>
+    <index>1102</index>
     <bic>044525837</bic>
     <namep>КУ ООО КБ "Мегаполис" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -30913,7 +30885,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1104</index>
+    <index>1103</index>
     <bic>044525740</bic>
     <namep>КУ ООО "Владпромбанк" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -30941,7 +30913,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1105</index>
+    <index>1104</index>
     <bic>044525897</bic>
     <namep>КУ АКБ "ЧУВАШКРЕДИТПРОМБАНК" ПАО - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -30969,7 +30941,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1106</index>
+    <index>1105</index>
     <bic>044674002</bic>
     <namep>ПУ БАНКА РОССИИ ЧЕХОВСКОЕ</namep>
     <cntrcd/>
@@ -30997,7 +30969,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1107</index>
+    <index>1106</index>
     <bic>044588101</bic>
     <namep>УФК по г. Москве</namep>
     <cntrcd>RU</cntrcd>
@@ -31025,7 +30997,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1108</index>
+    <index>1107</index>
     <bic>245011058</bic>
     <namep>ЦИК России</namep>
     <cntrcd>RU</cntrcd>
@@ -31053,7 +31025,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1109</index>
+    <index>1108</index>
     <bic>012202102</bic>
     <namep>УФК по Нижегородской области</namep>
     <cntrcd>RU</cntrcd>
@@ -31081,7 +31053,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1110</index>
+    <index>1109</index>
     <bic>041122101</bic>
     <namep>УФК по Архангельской области и Ненецкому автономному округу</namep>
     <cntrcd>RU</cntrcd>
@@ -31109,7 +31081,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1111</index>
+    <index>1110</index>
     <bic>100070031</bic>
     <namep>ОАО "ФинансКредитБанк"</namep>
     <cntrcd>KG</cntrcd>
@@ -31137,7 +31109,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1112</index>
+    <index>1111</index>
     <bic>040881100</bic>
     <namep>УФК по Хабаровскому краю</namep>
     <cntrcd>RU</cntrcd>
@@ -31165,7 +31137,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1113</index>
+    <index>1112</index>
     <bic>044525514</bic>
     <namep>АО АКБ "ЦентроКредит"</namep>
     <cntrcd>RU</cntrcd>
@@ -31193,7 +31165,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1114</index>
+    <index>1113</index>
     <bic>044525551</bic>
     <namep>АйСиБиСи Банк (АО)</namep>
     <cntrcd>RU</cntrcd>
@@ -31221,7 +31193,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1115</index>
+    <index>1114</index>
     <bic>044525699</bic>
     <namep>ООО "ПроКоммерцБанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -31249,7 +31221,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1116</index>
+    <index>1115</index>
     <bic>043807798</bic>
     <namep>КУРСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -31277,7 +31249,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1117</index>
+    <index>1116</index>
     <bic>043807330</bic>
     <namep>Центрально-Черноземный Филиал АО "Экспобанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -31305,7 +31277,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1118</index>
+    <index>1117</index>
     <bic>044525241</bic>
     <namep>КУ ЗАО "М БАНК" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31333,7 +31305,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1119</index>
+    <index>1118</index>
     <bic>044525242</bic>
     <namep>КУ КБ "ВЕГА-БАНК" (ООО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31361,7 +31333,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1120</index>
+    <index>1119</index>
     <bic>044525253</bic>
     <namep>КУ АО КБ "РУБЛЕВ" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31389,7 +31361,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1121</index>
+    <index>1120</index>
     <bic>044525274</bic>
     <namep>КУ БАНК ИТБ (АО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31417,7 +31389,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1122</index>
+    <index>1121</index>
     <bic>044525279</bic>
     <namep>КУ АО КБ "БТФ" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31445,7 +31417,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1123</index>
+    <index>1122</index>
     <bic>044525286</bic>
     <namep>КУ ОАО КБ "МВКБ" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31473,7 +31445,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1124</index>
+    <index>1123</index>
     <bic>044525298</bic>
     <namep>Ликвидатор АО "ОРБАНК" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31501,7 +31473,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1125</index>
+    <index>1124</index>
     <bic>044525304</bic>
     <namep>КУ ООО КБ "МИЛБАНК" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31529,7 +31501,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1126</index>
+    <index>1125</index>
     <bic>044525306</bic>
     <namep>КУ ПАО КБ "ЕВРОКОММЕРЦ" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31557,7 +31529,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1127</index>
+    <index>1126</index>
     <bic>044525325</bic>
     <namep>КУ ООО КБ "Жилкредит" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31585,7 +31557,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1128</index>
+    <index>1127</index>
     <bic>044525335</bic>
     <namep>КУ ООО КБ "РБС" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31613,7 +31585,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1129</index>
+    <index>1128</index>
     <bic>044525359</bic>
     <namep>КУ ПАО АКБ "РБР" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31641,7 +31613,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1130</index>
+    <index>1129</index>
     <bic>044525404</bic>
     <namep>КУ ООО КБ "Конфидэнс Банк" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31669,7 +31641,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1131</index>
+    <index>1130</index>
     <bic>044525485</bic>
     <namep>КУ КБ "КБР БАНК" (ООО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31697,7 +31669,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1132</index>
+    <index>1131</index>
     <bic>044525491</bic>
     <namep>КУ ООО ПИР Банк - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31725,7 +31697,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1133</index>
+    <index>1132</index>
     <bic>044525526</bic>
     <namep>КУ КБ "Русский ипотечный банк" (ООО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31753,7 +31725,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1134</index>
+    <index>1133</index>
     <bic>044525536</bic>
     <namep>КУ ОАО БАНК "МБФИ" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31781,7 +31753,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1135</index>
+    <index>1134</index>
     <bic>044525538</bic>
     <namep>КУ "РИАБАНК" (АО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31809,7 +31781,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1136</index>
+    <index>1135</index>
     <bic>044525549</bic>
     <namep>КУ АКБ "ФИНПРОМБАНК" (ПАО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31837,7 +31809,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1137</index>
+    <index>1136</index>
     <bic>044525553</bic>
     <namep>КУ ООО КБ "СОЮЗНЫЙ" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31865,7 +31837,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1138</index>
+    <index>1137</index>
     <bic>044525556</bic>
     <namep>КУ АКБ "БНКВ" (АО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31893,7 +31865,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1139</index>
+    <index>1138</index>
     <bic>044525563</bic>
     <namep>КУ АКБ "СТРАТЕГИЯ" (ПАО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31921,7 +31893,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1140</index>
+    <index>1139</index>
     <bic>044525584</bic>
     <namep>КУ "БАНК ГОРОД" (АО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31949,7 +31921,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1141</index>
+    <index>1140</index>
     <bic>044525591</bic>
     <namep>КУ АО "РУССТРОЙБАНК" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -31977,7 +31949,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1142</index>
+    <index>1141</index>
     <bic>045402601</bic>
     <namep>ОРЛОВСКОЕ ОТДЕЛЕНИЕ N8595 ПАО СБЕРБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -32005,7 +31977,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1143</index>
+    <index>1142</index>
     <bic>045402751</bic>
     <namep>ОРЛОВСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -32033,7 +32005,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1144</index>
+    <index>1143</index>
     <bic>044525547</bic>
     <namep>КУ КБ "ФИНАНСОВЫЙ СТАНДАРТ" (ООО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -32061,7 +32033,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1145</index>
+    <index>1144</index>
     <bic>040507101</bic>
     <namep>УФК по Еврейской автономной области</namep>
     <cntrcd>RU</cntrcd>
@@ -32089,7 +32061,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1146</index>
+    <index>1145</index>
     <bic>010507002</bic>
     <namep>УФК по Приморскому краю</namep>
     <cntrcd>RU</cntrcd>
@@ -32117,7 +32089,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1147</index>
+    <index>1146</index>
     <bic>040813727</bic>
     <namep>ФИЛИАЛ БАНКА ВТБ (ПАО) В Г. ХАБАРОВСКЕ</namep>
     <cntrcd>RU</cntrcd>
@@ -32145,7 +32117,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1148</index>
+    <index>1147</index>
     <bic>040813770</bic>
     <namep>ФИЛИАЛ "ХАБАРОВСКИЙ" АО "АЛЬФА-БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -32173,7 +32145,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1149</index>
+    <index>1148</index>
     <bic>040813864</bic>
     <namep>ХАБАРОВСКИЙ ФИЛИАЛ АКБ "БЭНК ОФ ЧАЙНА"(АО)</namep>
     <cntrcd>RU</cntrcd>
@@ -32201,7 +32173,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1150</index>
+    <index>1149</index>
     <bic>040813700</bic>
     <namep>КУ Банк "Уссури" (АО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -32229,7 +32201,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1151</index>
+    <index>1150</index>
     <bic>017719101</bic>
     <namep>УФК ПО ЧУКОТСКОМУ АВТОНОМНОМУ ОКРУГУ</namep>
     <cntrcd>RU</cntrcd>
@@ -32257,7 +32229,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1152</index>
+    <index>1151</index>
     <bic>010813050</bic>
     <namep>УФК по Хабаровскому краю</namep>
     <cntrcd>RU</cntrcd>
@@ -32285,7 +32257,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1153</index>
+    <index>1152</index>
     <bic>277000440</bic>
     <namep>ИЗБИРАТЕЛЬНАЯ КОМИССИЯ ЧУКОТСКОГО АВТОНОМНОГО ОКРУГА</namep>
     <cntrcd>RU</cntrcd>
@@ -32313,7 +32285,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1154</index>
+    <index>1153</index>
     <bic>016401800</bic>
     <namep>УФК по Сахалинской области</namep>
     <cntrcd>RU</cntrcd>
@@ -32341,7 +32313,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1155</index>
+    <index>1154</index>
     <bic>046401444</bic>
     <namep>Филиал АО "Экспобанк" в г. Южно-Сахалинске</namep>
     <cntrcd>RU</cntrcd>
@@ -32369,7 +32341,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1156</index>
+    <index>1155</index>
     <bic>046401747</bic>
     <namep>САХАЛИНСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -32397,7 +32369,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1157</index>
+    <index>1156</index>
     <bic>046401772</bic>
     <namep>Банк "ИТУРУП" (ООО)</namep>
     <cntrcd>RU</cntrcd>
@@ -32425,7 +32397,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1158</index>
+    <index>1157</index>
     <bic>264000026</bic>
     <namep>Избирательная комиссия Сахалинской области</namep>
     <cntrcd>RU</cntrcd>
@@ -32453,7 +32425,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1159</index>
+    <index>1158</index>
     <bic>040349055</bic>
     <namep>НАЦИОНАЛЬНЫЙ БАНК РЕСПУБЛИКИ АБХАЗИЯ</namep>
     <cntrcd>AB</cntrcd>
@@ -32481,7 +32453,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1160</index>
+    <index>1159</index>
     <bic>046577952</bic>
     <namep>ФИЛИАЛ БАНКА ВТБ (ПАО) В Г. ЕКАТЕРИНБУРГЕ</namep>
     <cntrcd>RU</cntrcd>
@@ -32509,7 +32481,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1161</index>
+    <index>1160</index>
     <bic>046015602</bic>
     <namep>ЮГО-ЗАПАДНЫЙ БАНК ПАО СБЕРБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -32537,7 +32509,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1162</index>
+    <index>1161</index>
     <bic>044525349</bic>
     <namep>Ликвидатор АО КБ "ИС Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -32565,7 +32537,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1163</index>
+    <index>1162</index>
     <bic>043510123</bic>
     <namep>АО "ГЕНБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -32593,7 +32565,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1164</index>
+    <index>1163</index>
     <bic>046015052</bic>
     <namep>ООО КБ "РОСТФИНАНС"</namep>
     <cntrcd>RU</cntrcd>
@@ -32621,7 +32593,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1165</index>
+    <index>1164</index>
     <bic>043510107</bic>
     <namep>СИМФЕРОПОЛЬСКИЙ ФИЛИАЛ АБ "РОССИЯ"</namep>
     <cntrcd>RU</cntrcd>
@@ -32649,7 +32621,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1166</index>
+    <index>1165</index>
     <bic>043510101</bic>
     <namep>АО "БАНК ЧБРР"</namep>
     <cntrcd>RU</cntrcd>
@@ -32677,7 +32649,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1167</index>
+    <index>1166</index>
     <bic>228000025</bic>
     <namep>избирательная комиссия Тверской области</namep>
     <cntrcd>RU</cntrcd>
@@ -32705,7 +32677,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1168</index>
+    <index>1167</index>
     <bic>278000117</bic>
     <namep>Избирательная комиссия Ярославской области</namep>
     <cntrcd>RU</cntrcd>
@@ -32733,7 +32705,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1169</index>
+    <index>1168</index>
     <bic>044525786</bic>
     <namep>АО "БАНК СГБ"</namep>
     <cntrcd>RU</cntrcd>
@@ -32761,7 +32733,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1170</index>
+    <index>1169</index>
     <bic>044525498</bic>
     <namep>АО Банк "Национальный стандарт"</namep>
     <cntrcd>RU</cntrcd>
@@ -32789,7 +32761,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1171</index>
+    <index>1170</index>
     <bic>044525767</bic>
     <namep>АО "Кредит Европа Банк (Россия)"</namep>
     <cntrcd>RU</cntrcd>
@@ -32817,7 +32789,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1172</index>
+    <index>1171</index>
     <bic>044525165</bic>
     <namep>КУ ПАО АКБ "РФА" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -32845,7 +32817,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1173</index>
+    <index>1172</index>
     <bic>044525071</bic>
     <namep>КУ ООО "ВЕСТИНТЕРБАНК" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -32873,7 +32845,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1174</index>
+    <index>1173</index>
     <bic>044525473</bic>
     <namep>Банк Глобус (АО)</namep>
     <cntrcd>RU</cntrcd>
@@ -32901,7 +32873,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1175</index>
+    <index>1174</index>
     <bic>040407853</bic>
     <namep>КРАСН.Ф-Л АО АИКБ "ЕНИСЕЙСК.ОБЪЕД.БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -32929,7 +32901,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1176</index>
+    <index>1175</index>
     <bic>047102804</bic>
     <namep>КУ БАНК СБРР (ООО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -32957,7 +32929,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1177</index>
+    <index>1176</index>
     <bic>040407523</bic>
     <namep>АО АИКБ "ЕНИСЕЙСКИЙ ОБЪЕДИНЕННЫЙ БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -32985,7 +32957,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1178</index>
+    <index>1177</index>
     <bic>045354860</bic>
     <namep>АКБ "ФОРШТАДТ" (АО)</namep>
     <cntrcd>RU</cntrcd>
@@ -33013,7 +32985,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1179</index>
+    <index>1178</index>
     <bic>015209001</bic>
     <namep>УФК по Омской области</namep>
     <cntrcd>RU</cntrcd>
@@ -33041,7 +33013,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1180</index>
+    <index>1179</index>
     <bic>041806715</bic>
     <namep>Южный ф-л ПАО "Банк ПСБ"</namep>
     <cntrcd>RU</cntrcd>
@@ -33069,7 +33041,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1181</index>
+    <index>1180</index>
     <bic>046015051</bic>
     <namep>Ф-Л АКБ "ФОРА-БАНК" (АО) В Г.РОСТОВ-НА-ДОНУ</namep>
     <cntrcd>RU</cntrcd>
@@ -33097,7 +33069,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1182</index>
+    <index>1181</index>
     <bic>046015207</bic>
     <namep>ФИЛИАЛ "РОСТОВСКИЙ" АО "АЛЬФА-БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -33125,7 +33097,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1183</index>
+    <index>1182</index>
     <bic>046015762</bic>
     <namep>ПАО КБ "ЦЕНТР-ИНВЕСТ"</namep>
     <cntrcd>RU</cntrcd>
@@ -33153,7 +33125,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1184</index>
+    <index>1183</index>
     <bic>040349556</bic>
     <namep>ЮЖНЫЙ ФИЛИАЛ АО "РАЙФФАЙЗЕНБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -33181,7 +33153,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1185</index>
+    <index>1184</index>
     <bic>040037101</bic>
     <namep>УФК по г. Москве</namep>
     <cntrcd>RU</cntrcd>
@@ -33209,7 +33181,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1186</index>
+    <index>1185</index>
     <bic>004525988</bic>
     <namep>УФК ПО Г. МОСКВЕ</namep>
     <cntrcd>RU</cntrcd>
@@ -33237,7 +33209,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1187</index>
+    <index>1186</index>
     <bic>044030852</bic>
     <namep>АО БАНК "ПСКБ"</namep>
     <cntrcd>RU</cntrcd>
@@ -33265,7 +33237,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1188</index>
+    <index>1187</index>
     <bic>040702760</bic>
     <namep>ПАО "Банк Ставр"</namep>
     <cntrcd>RU</cntrcd>
@@ -33293,7 +33265,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1189</index>
+    <index>1188</index>
     <bic>044525057</bic>
     <namep>КУ ОАО "БАНК РОССИЙСКИЙ КРЕДИТ" -ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -33321,7 +33293,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1190</index>
+    <index>1189</index>
     <bic>044030764</bic>
     <namep>ФИЛИАЛ БАНКА "ВБРР" (АО) В Г.САНКТ-ПЕТЕРБУРГЕ</namep>
     <cntrcd>RU</cntrcd>
@@ -33349,7 +33321,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1191</index>
+    <index>1190</index>
     <bic>044525505</bic>
     <namep>НКО АО НРД</namep>
     <cntrcd>RU</cntrcd>
@@ -33377,7 +33349,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1192</index>
+    <index>1191</index>
     <bic>044525238</bic>
     <namep>КУ АКБ "АПАБАНК" (АО) - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -33405,7 +33377,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1193</index>
+    <index>1192</index>
     <bic>040397002</bic>
     <namep>ПУ БАНКА РОССИИ ЦЕМЕССКОЕ</namep>
     <cntrcd/>
@@ -33433,7 +33405,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1194</index>
+    <index>1193</index>
     <bic>044030742</bic>
     <namep>ФИЛИАЛ АКБ "СЛАВИЯ" (АО) В Г.САНКТ-ПЕТЕРБУРГ</namep>
     <cntrcd>RU</cntrcd>
@@ -33461,7 +33433,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1195</index>
+    <index>1194</index>
     <bic>044525991</bic>
     <namep>Росбанк филиал АВТО АО "ТБанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -33489,7 +33461,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1196</index>
+    <index>1195</index>
     <bic>100070024</bic>
     <namep>ЗАО "Спитамен Банк"</namep>
     <cntrcd>TJ</cntrcd>
@@ -33517,7 +33489,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1197</index>
+    <index>1196</index>
     <bic>046579002</bic>
     <namep>ПУ БАНКА РОССИИ СОЛНЕЧНОЕ</namep>
     <cntrcd/>
@@ -33545,7 +33517,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1198</index>
+    <index>1197</index>
     <bic>048140002</bic>
     <namep>ПУ БАНКА РОССИИ ГВАРДЕЙСКОЕ</namep>
     <cntrcd/>
@@ -33573,7 +33545,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1199</index>
+    <index>1198</index>
     <bic>044566002</bic>
     <namep>Д-Т НАЛ. ДЕН. ОБРАЩЕНИЯ БАНКА РОССИИ</namep>
     <cntrcd/>
@@ -33601,7 +33573,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1200</index>
+    <index>1199</index>
     <bic>040394002</bic>
     <namep>ПУ БАНКА РОССИИ СЕВЕРНОЕ</namep>
     <cntrcd/>
@@ -33629,7 +33601,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1201</index>
+    <index>1200</index>
     <bic>044080002</bic>
     <namep>ПУ БАНКА РОССИИ НАБЕРЕЖНОЕ</namep>
     <cntrcd/>
@@ -33657,7 +33629,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1202</index>
+    <index>1201</index>
     <bic>040486002</bic>
     <namep>ПУ БАНКА РОССИИ РЕЧНОЕ</namep>
     <cntrcd/>
@@ -33685,7 +33657,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1203</index>
+    <index>1202</index>
     <bic>044536002</bic>
     <namep>ФИНАНСОВЫЙ Д-Т БАНКА РОССИИ</namep>
     <cntrcd/>
@@ -33713,7 +33685,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1204</index>
+    <index>1203</index>
     <bic>044537002</bic>
     <namep>Д-Т БУХУЧЕТА И ОТЧЕТНОСТИ БАНКА РОССИИ</namep>
     <cntrcd/>
@@ -33741,7 +33713,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1205</index>
+    <index>1204</index>
     <bic>046489002</bic>
     <namep>ПУ БАНКА РОССИИ ОХОТСКОЕ</namep>
     <cntrcd/>
@@ -33769,7 +33741,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1206</index>
+    <index>1205</index>
     <bic>040004002</bic>
     <namep>ПУ БАНКА РОССИИ N 67903</namep>
     <cntrcd/>
@@ -33797,7 +33769,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1207</index>
+    <index>1206</index>
     <bic>049514745</bic>
     <namep>ООО "ХАКАССКИЙ МУНИЦИПАЛЬНЫЙ БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -33825,7 +33797,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1208</index>
+    <index>1207</index>
     <bic>044525659</bic>
     <namep>ПАО "МОСКОВСКИЙ КРЕДИТНЫЙ БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -33853,7 +33825,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1209</index>
+    <index>1208</index>
     <bic>044525981</bic>
     <namep>АКБ "НООСФЕРА" (АО)</namep>
     <cntrcd>RU</cntrcd>
@@ -33881,7 +33853,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1210</index>
+    <index>1209</index>
     <bic>045354814</bic>
     <namep>ПАО "НИКО-БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -33909,7 +33881,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1211</index>
+    <index>1210</index>
     <bic>040507868</bic>
     <namep>Росбанк филиал Дальний Восток АО "ТБанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -33937,7 +33909,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1212</index>
+    <index>1211</index>
     <bic>046311843</bic>
     <namep>САРАТОВСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -33965,7 +33937,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1213</index>
+    <index>1212</index>
     <bic>044525733</bic>
     <namep>ООО "Ю Би Эс Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -33993,7 +33965,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1214</index>
+    <index>1213</index>
     <bic>044501077</bic>
     <namep>НКО АО НРД</namep>
     <cntrcd>RU</cntrcd>
@@ -34021,7 +33993,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1215</index>
+    <index>1214</index>
     <bic>046577501</bic>
     <namep>ФИЛИАЛ № 6602 БАНКА ВТБ (ПАО)</namep>
     <cntrcd>RU</cntrcd>
@@ -34049,7 +34021,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1216</index>
+    <index>1215</index>
     <bic>225000021</bic>
     <namep>ИЗБИРАТЕЛЬНАЯ КОМИССИЯ ИРКУТСКОЙ ОБЛАСТИ</namep>
     <cntrcd>RU</cntrcd>
@@ -34077,7 +34049,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1217</index>
+    <index>1216</index>
     <bic>044525494</bic>
     <namep>ООО "СМЛТ Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -34105,7 +34077,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1218</index>
+    <index>1217</index>
     <bic>040349521</bic>
     <namep>ФИЛИАЛ БАНКА "ВБРР" (АО) В Г. КРАСНОДАРЕ</namep>
     <cntrcd>RU</cntrcd>
@@ -34133,7 +34105,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1219</index>
+    <index>1218</index>
     <bic>044030812</bic>
     <namep>ФИЛИАЛ "САНКТ-ПЕТЕРБУРГСКИЙ" АО "ОТП БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -34161,7 +34133,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1220</index>
+    <index>1219</index>
     <bic>047501830</bic>
     <namep>ФИЛИАЛ "ЧЕЛЯБИНСКИЙ" АО "ОТП БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -34189,7 +34161,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1221</index>
+    <index>1220</index>
     <bic>040813757</bic>
     <namep>ФИЛИАЛ "ДАЛЬНЕВОСТОЧНЫЙ" АО "ОТП БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -34217,7 +34189,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1222</index>
+    <index>1221</index>
     <bic>043601707</bic>
     <namep>ФИЛИАЛ "САМАРСКИЙ" АО "ОТП БАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -34245,7 +34217,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1223</index>
+    <index>1222</index>
     <bic>044525311</bic>
     <namep>АО "ОТП Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -34273,7 +34245,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1224</index>
+    <index>1223</index>
     <bic>044525460</bic>
     <namep>АО "Экспобанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -34301,7 +34273,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1225</index>
+    <index>1224</index>
     <bic>044525378</bic>
     <namep>КУ ООО КБ "ОПМ-БАНК" - ГК "АСВ"</namep>
     <cntrcd>RU</cntrcd>
@@ -34329,7 +34301,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1226</index>
+    <index>1225</index>
     <bic>044030861</bic>
     <namep>АО "АБ "РОССИЯ"</namep>
     <cntrcd>RU</cntrcd>
@@ -34357,7 +34329,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1227</index>
+    <index>1226</index>
     <bic>043469743</bic>
     <namep>ПАО "СОВКОМБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -34385,7 +34357,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1228</index>
+    <index>1227</index>
     <bic>044525185</bic>
     <namep>"БНП ПАРИБА БАНК" АО</namep>
     <cntrcd>RU</cntrcd>
@@ -34413,7 +34385,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1229</index>
+    <index>1228</index>
     <bic>044525202</bic>
     <namep>АО "РенКап Банк"</namep>
     <cntrcd>RU</cntrcd>
@@ -34441,7 +34413,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1230</index>
+    <index>1229</index>
     <bic>281000080</bic>
     <namep>Избирательная комиссия Республики Бурятия</namep>
     <cntrcd>RU</cntrcd>
@@ -34469,7 +34441,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1231</index>
+    <index>1230</index>
     <bic>049304001</bic>
     <namep>ОКЦ № 11 СибГУ Банка России</namep>
     <cntrcd/>
@@ -34497,35 +34469,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1232</index>
-    <bic>044525089</bic>
-    <namep>АО РНКО "Финансовый ландшафт"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>125167</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>пр-кт Ленинградский, д.47, стр. 3</adr>
-    <datein>2025-07-04</datein>
-    <pttype>20</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525089000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30103810745374525089</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>21</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3557-К</regn>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1233</index>
+    <index>1231</index>
     <bic>043601607</bic>
     <namep>ПОВОЛЖСКИЙ БАНК ПАО СБЕРБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -34553,7 +34497,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1234</index>
+    <index>1232</index>
     <bic>040813608</bic>
     <namep>ДАЛЬНЕВОСТОЧНЫЙ БАНК ПАО СБЕРБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -34581,7 +34525,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1235</index>
+    <index>1233</index>
     <bic>040813713</bic>
     <namep>ФИЛИАЛ № 2754 БАНКА ВТБ (ПАО)</namep>
     <cntrcd>RU</cntrcd>
@@ -34609,35 +34553,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1236</index>
-    <bic>024501901</bic>
-    <namep>Межрегиональное операционное УФК</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>109240</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>ул. Верхняя Радищевская, д.11, стр.1</adr>
-    <datein>2011-09-13</datein>
-    <pttype>52</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4501002901</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>40816810400000001901</account>
-    <regulationaccounttype>TRSA</regulationaccounttype>
-    <ck>26</ck>
-    <accountcbrbic>044501002</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn/>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1237</index>
+    <index>1234</index>
     <bic>047102651</bic>
     <namep>ЗАПАДНО-СИБИРСКОЕ ОТДЕЛЕНИЕ№8647 ПАО СБЕРБАНК</namep>
     <cntrcd>RU</cntrcd>
@@ -34665,7 +34581,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1238</index>
+    <index>1235</index>
     <bic>048702781</bic>
     <namep>"Северный Народный Банк" (АО)</namep>
     <cntrcd>RU</cntrcd>
@@ -34693,7 +34609,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1239</index>
+    <index>1236</index>
     <bic>207000150</bic>
     <namep>избирательная комиссия Ставропольского края</namep>
     <cntrcd>RU</cntrcd>
@@ -34718,346 +34634,10 @@
     <englname/>
     <swbic/>
     <defaultswbic/>
-    <dateout>2026-12-08</dateout>
-  </row>
-  <row>
-    <index>1240</index>
-    <bic>042908001</bic>
-    <namep>ОКЦ № 9 ГУ Банка России по ЦФО</namep>
-    <cntrcd/>
-    <rgn>29</rgn>
-    <ind>248001</ind>
-    <tnp>г</tnp>
-    <nnp>Калуга</nnp>
-    <adr>ул Ленина, 76</adr>
-    <datein>1994-01-20</datein>
-    <pttype>12</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>0</xchtype>
-    <uid>2908001000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account/>
-    <regulationaccounttype/>
-    <ck/>
-    <accountcbrbic/>
-    <accountstatus/>
-    <regn/>
-    <prntbic>044525000</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
     <dateout/>
   </row>
   <row>
-    <index>1241</index>
-    <bic>043207782</bic>
-    <namep>КЕМЕРОВСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>32</rgn>
-    <ind>650000</ind>
-    <tnp>г</tnp>
-    <nnp>Кемерово</nnp>
-    <adr>ул. Ноградская, д. 1</adr>
-    <datein>2002-04-04</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>3207782000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810800000000782</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>66</ck>
-    <accountcbrbic>043207001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3349/56</regn>
-    <prntbic>044525111</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1242</index>
-    <bic>044525123</bic>
-    <namep>МБЭС</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>107996</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>ГСП-6, ул. Маши Порываевой, д. 11</adr>
-    <datein>2016-04-26</datein>
-    <pttype>20</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525123000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810145250000123</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>22</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>7388</regn>
-    <prntbic/>
-    <englname>INTERNATIONAL BANK FOR ECONOMIC CO-OPERATION</englname>
-    <swbic>IBECRUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1243</index>
-    <bic>212000008</bic>
-    <namep>Избирательная комиссия Астраханской области</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>12</rgn>
-    <ind>414000</ind>
-    <tnp>г</tnp>
-    <nnp>Астрахань</nnp>
-    <adr>ул.Советская,д.14</adr>
-    <datein>1995-08-18</datein>
-    <pttype>99</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>1203001001</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>40301810700000000001</account>
-    <regulationaccounttype>BANA</regulationaccounttype>
-    <ck>29</ck>
-    <accountcbrbic>041203001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn/>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1244</index>
-    <bic>044030879</bic>
-    <namep>СПБФ АО БАНК "СНГБ"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>40</rgn>
-    <ind>191014</ind>
-    <tnp>г</tnp>
-    <nnp>Санкт-Петербург</nnp>
-    <adr>Парадная улица, дом 3, корпус 2, литера А</adr>
-    <datein>2016-02-02</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4030879000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810440300000879</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>42</ck>
-    <accountcbrbic>044030001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>588/9</regn>
-    <prntbic>047144709</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1245</index>
-    <bic>044525063</bic>
-    <namep>РНКО "Р-ИНКАС" (ООО)</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>127051</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>Малый Каретный переулок, дом  8</adr>
-    <datein>2017-03-22</datein>
-    <pttype>20</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525063000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30103810245250000063</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>64</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3536-К</regn>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1246</index>
-    <bic>049205805</bic>
-    <namep>ПАО "АК БАРС" БАНК</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>92</rgn>
-    <ind>420066</ind>
-    <tnp>г</tnp>
-    <nnp>Казань</nnp>
-    <adr>ул  Декабристов, 1</adr>
-    <datein>1993-12-23</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>9205805000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810000000000805</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>45</ck>
-    <accountcbrbic>049205001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>2590</regn>
-    <prntbic/>
-    <englname>AK BARS BANK</englname>
-    <swbic>ARRSRU2KXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1247</index>
-    <bic>044525232</bic>
-    <namep>ПАО "МТС-Банк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>115432</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>просп. Андропова, д.18, корп.1</adr>
-    <datein>1998-03-25</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525232000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810600000000232</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>81</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>2268</regn>
-    <prntbic/>
-    <englname>MTS BANK</englname>
-    <swbic>MBRDRUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1248</index>
-    <bic>046614632</bic>
-    <namep>СМОЛЕНСКОЕ ОТДЕЛЕНИЕ N8609 ПАО СБЕРБАНК</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>66</rgn>
-    <ind>214030</ind>
-    <tnp>г</tnp>
-    <nnp>Смоленск</nnp>
-    <adr>ул. Нормандии-Неман, д. 23</adr>
-    <datein>1994-06-01</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>6614632000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810000000000632</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>44</ck>
-    <accountcbrbic>046614001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1481/1389</regn>
-    <prntbic>044525225</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1249</index>
-    <bic>040407795</bic>
-    <namep>КУ АКБ "ЕНИСЕЙ" (ПАО) - ГК "АСВ"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>109240</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>ул. Высоцкого, д. 4</adr>
-    <datein>1997-12-05</datein>
-    <pttype>90</pttype>
-    <srvcs>1</srvcs>
-    <xchtype>0</xchtype>
-    <uid>0407795000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810800000000795</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>26</ck>
-    <accountcbrbic>040407001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>474</regn>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1250</index>
-    <bic>044525187</bic>
-    <namep>Банк ВТБ (ПАО)</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>123100</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>Пресненская наб., дом 12</adr>
-    <datein>2024-04-05</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525187000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>40701810945374525187</account>
-    <regulationaccounttype>TRUA</regulationaccounttype>
-    <ck>67</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1000</regn>
-    <prntbic/>
-    <englname>VTB BANK (PJSC)</englname>
-    <swbic>VTBRRUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1251</index>
-    <bic>044442001</bic>
-    <namep>ОКЦ № 12 ДГУ Банка России</namep>
-    <cntrcd/>
-    <rgn>44</rgn>
-    <ind>685000</ind>
-    <tnp>г</tnp>
-    <nnp>Магадан</nnp>
-    <adr>ул Пушкина, 4</adr>
-    <datein>1994-01-20</datein>
-    <pttype>12</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4442001000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account/>
-    <regulationaccounttype/>
-    <ck/>
-    <accountcbrbic/>
-    <accountstatus/>
-    <regn/>
-    <prntbic>040507001</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1252</index>
+    <index>1237</index>
     <bic>044525222</bic>
     <namep>ИНГ БАНК (ЕВРАЗИЯ) АО</namep>
     <cntrcd>RU</cntrcd>
@@ -35085,1379 +34665,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1253</index>
-    <bic>046015327</bic>
-    <namep>Филиал "Ростовский" АО "ОТП Банк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>60</rgn>
-    <ind>347880</ind>
-    <tnp>г</tnp>
-    <nnp>Гуково</nnp>
-    <adr>ул. Красная Горка, д. 3</adr>
-    <datein>2023-11-03</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>6015327000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810345376015327</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>67</ck>
-    <accountcbrbic>046015001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>2766/9</regn>
-    <prntbic>044525311</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1254</index>
-    <bic>042520811</bic>
-    <namep>Конкурсный управляющий АО "ГринКомБанк" - ГК "АСВ"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>109240</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>ул. Высоцкого, д.4</adr>
-    <datein>2017-04-21</datein>
-    <pttype>90</pttype>
-    <srvcs>1</srvcs>
-    <xchtype>0</xchtype>
-    <uid>2520811000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810950040000811</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>81</ck>
-    <accountcbrbic>042520001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1184</regn>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1255</index>
-    <bic>044525593</bic>
-    <namep>АО "АЛЬФА-БАНК"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>107078</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>ул. Каланчевская, д. 27</adr>
-    <datein>1998-03-25</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525593000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810200000000593</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>53</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1326</regn>
-    <prntbic/>
-    <englname>ALFA-BANK</englname>
-    <swbic>ALFARUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1256</index>
-    <bic>044525613</bic>
-    <namep>ГК "АСВ", АСВ.РФ</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>109240</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>ул. Высоцкого, д. 4</adr>
-    <datein>2026-11-18</datein>
-    <pttype>20</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>0</xchtype>
-    <uid>4525613000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30127810045374525613</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>02</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>ГКАСВ</regn>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1257</index>
-    <bic>266000058</bic>
-    <namep>Избирательная комиссия Смоленской области</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>66</rgn>
-    <ind>214008</ind>
-    <tnp>г</tnp>
-    <nnp>Смоленск</nnp>
-    <adr>пл Ленина, 1</adr>
-    <datein>1995-09-15</datein>
-    <pttype>99</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>6614001007</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>40301810800000000541</account>
-    <regulationaccounttype>BANA</regulationaccounttype>
-    <ck>64</ck>
-    <accountcbrbic>046614001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn/>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1258</index>
-    <bic>040394102</bic>
-    <namep>УФК по Ставропольскому краю</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>07</rgn>
-    <ind>355031</ind>
-    <tnp>г</tnp>
-    <nnp>Ставрополь</nnp>
-    <adr>ул. Партизанская, д. 1в</adr>
-    <datein>2026-11-19</datein>
-    <pttype>52</pttype>
-    <srvcs>1</srvcs>
-    <xchtype>0</xchtype>
-    <uid>0394002003</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>40116810045370000113</account>
-    <regulationaccounttype>TRSA</regulationaccounttype>
-    <ck>13</ck>
-    <accountcbrbic>040394002</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn/>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1259</index>
-    <bic>044525147</bic>
-    <namep>АО "Авто Финанс Банк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>109028</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>Серебряническая наб., дом 29</adr>
-    <datein>2016-05-12</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525147000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810545250000147</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>30</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>170</regn>
-    <prntbic/>
-    <englname>RN BANK</englname>
-    <swbic>RNBKRUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1260</index>
-    <bic>042520780</bic>
-    <namep>Филиал "Сибирский" АО "РЕАЛИСТ БАНК"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>25</rgn>
-    <ind>664007</ind>
-    <tnp>г</tnp>
-    <nnp>Иркутск</nnp>
-    <adr>ул. Октябрьской Революции, д. 5</adr>
-    <datein>2019-03-05</datein>
-    <pttype>30</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>2520780000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810750042520780</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>83</ck>
-    <accountcbrbic>042520001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1067/4</regn>
-    <prntbic>044525285</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1261</index>
-    <bic>044030858</bic>
-    <namep>ПЕТЕРБУРГСКИЙ ФИЛИАЛ АО ЮНИКРЕДИТ БАНКА</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>40</rgn>
-    <ind>191025</ind>
-    <tnp>г</tnp>
-    <nnp>Санкт-Петербург</nnp>
-    <adr>наб. реки Фонтанки, 48/2</adr>
-    <datein>1997-12-31</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4030858000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810800000000858</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>60</ck>
-    <accountcbrbic>044030001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1/1</regn>
-    <prntbic>044525545</prntbic>
-    <englname>Petersburg Branch of AO UniCredit Bank</englname>
-    <swbic>IMBKRUMMPET</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1262</index>
-    <bic>042748701</bic>
-    <namep>КБ "ЭНЕРГОТРАНСБАНК" (АО)</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>27</rgn>
-    <ind>236016</ind>
-    <tnp>г</tnp>
-    <nnp>Калининград</nnp>
-    <adr>ул. Клиническая, дом 83 "А"</adr>
-    <datein>1996-12-05</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>2748701000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810800000000701</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>81</ck>
-    <accountcbrbic>042748001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1307</regn>
-    <prntbic/>
-    <englname>CB "ENERGOTRANSBANK" (JSC)</englname>
-    <swbic>ENGORU2KXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1263</index>
-    <bic>044030705</bic>
-    <namep>ПАО "БАЛТИНВЕСТБАНК"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>40</rgn>
-    <ind>197198</ind>
-    <tnp>г</tnp>
-    <nnp>Санкт-Петербург</nnp>
-    <adr>улица Дивенская, дом 1, литера А</adr>
-    <datein>1997-12-31</datein>
-    <pttype>20</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4030705000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810500000000705</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>27</ck>
-    <accountcbrbic>044030001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3176</regn>
-    <prntbic/>
-    <englname>PJSC BALTINVESTBANK</englname>
-    <swbic>UNEBRU2PXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1264</index>
-    <bic>040702788</bic>
-    <namep>ФИЛИАЛ БАНКА ВТБ (ПАО) В Г. СТАВРОПОЛЕ</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>07</rgn>
-    <ind>355035</ind>
-    <tnp>г</tnp>
-    <nnp>Ставрополь</nnp>
-    <adr>ул. Маршала Жукова, д. 7</adr>
-    <datein>1991-08-06</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>0702788000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810100000000788</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>82</ck>
-    <accountcbrbic>040702001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1000/9</regn>
-    <prntbic>044525187</prntbic>
-    <englname/>
-    <swbic>VTBRRUM2STA</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1265</index>
-    <bic>040349788</bic>
-    <namep>КРАСНОДАРСКИЙ ФИЛИАЛ АБ "РОССИЯ"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>03</rgn>
-    <ind>350063</ind>
-    <tnp>г</tnp>
-    <nnp>Краснодар</nnp>
-    <adr>ул. им. Кирова, дом 15, помещ. № 1101</adr>
-    <datein>2013-10-28</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>0349788000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810003490000788</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>68</ck>
-    <accountcbrbic>040349001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>328/20</regn>
-    <prntbic>044030861</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1266</index>
-    <bic>044525615</bic>
-    <namep>Филиал "Открытие" АО "БМ-Банк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>105066</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>ул. Спартаковская, д.5,стр.1, пом.1/2</adr>
-    <datein>2025-01-03</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525615000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810645374525615</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>14</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>2748/64</regn>
-    <prntbic>044525062</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1267</index>
-    <bic>044525084</bic>
-    <namep>Ликвидатор АО "РУНЭТБАНК"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>123056</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>ул Гашека, 9, к 4, стр 1</adr>
-    <datein>2016-05-12</datein>
-    <pttype>90</pttype>
-    <srvcs>1</srvcs>
-    <xchtype>0</xchtype>
-    <uid>4525084000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810145250000084</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>53</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>2829</regn>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1268</index>
-    <bic>049205131</bic>
-    <namep>АО "Банк 131"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>92</rgn>
-    <ind>420111</ind>
-    <tnp>г</tnp>
-    <nnp>Казань</nnp>
-    <adr>улица Карла Маркса, здание 28</adr>
-    <datein>2019-04-01</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>9205131000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810822029205131</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>32</ck>
-    <accountcbrbic>049205001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3538</regn>
-    <prntbic/>
-    <englname>Bank 131 Joint Stock Company</englname>
-    <swbic>PAYXRU2UXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1269</index>
-    <bic>044525900</bic>
-    <namep>ООО "Цифра банк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>123112</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>вн. тер. г. муниципальный округ Пресненский, 1-й Красногвардейский проезд, д. 15, помещение 1/17</adr>
-    <datein>2015-11-26</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525900000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810245250000900</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>23</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1143</regn>
-    <prntbic/>
-    <englname>LIMITED LIABILITY COMPANY 'CIFRA BANK'</englname>
-    <swbic>FRFLRUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1270</index>
-    <bic>044525111</bic>
-    <namep>АО "Россельхозбанк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>119034</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>Гагаринский переулок, дом 3</adr>
-    <datein>2000-05-12</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525111000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810200000000111</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>73</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3349</regn>
-    <prntbic/>
-    <englname>JSC ROSSELKHOZBANK</englname>
-    <swbic>RUAGRUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1271</index>
-    <bic>044525225</bic>
-    <namep>ПАО Сбербанк</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>117312</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>улица Вавилова, дом 19</adr>
-    <datein>1999-09-27</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525225000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810400000000225</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>78</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1481</regn>
-    <prntbic/>
-    <englname>SBERBANK</englname>
-    <swbic>SABRRUMM012</swbic>
-    <defaultswbic>0</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1272</index>
-    <bic>044525099</bic>
-    <namep>Московский филиал АО "БКС Банк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>129110</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>Проспект Мира, д. 69, стр. 1</adr>
-    <datein>2016-06-17</datein>
-    <pttype>30</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525099000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810745250000099</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>22</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>101/1</regn>
-    <prntbic>044525631</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1273</index>
-    <bic>044525326</bic>
-    <namep>АКБ "Трансстройбанк" (АО)</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>115093</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>ул. Дубининская, д.94</adr>
-    <datein>2015-09-16</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525326000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810845250000326</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>10</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>2807</regn>
-    <prntbic/>
-    <englname>Joint Stock Commercial Bank "Transstroibank" (Joint Stock Company) ("Transstroibank")</englname>
-    <swbic>TRSNRUMM</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1274</index>
-    <bic>040397100</bic>
-    <namep>УФК по Краснодарскому краю</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>03</rgn>
-    <ind>350000</ind>
-    <tnp>г</tnp>
-    <nnp>Краснодар</nnp>
-    <adr>ул Карасунская, 155</adr>
-    <datein>2013-02-25</datein>
-    <pttype>52</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>0397002001</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>40116810900000010001</account>
-    <regulationaccounttype>TRSA</regulationaccounttype>
-    <ck>99</ck>
-    <accountcbrbic>040397002</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn/>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1275</index>
-    <bic>287000077</bic>
-    <namep>Избирательная комиссия Республики Коми</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>87</rgn>
-    <ind>167000</ind>
-    <tnp>г</tnp>
-    <nnp>Сыктывкар</nnp>
-    <adr>ул. Коммунистическая, д. 8</adr>
-    <datein>1995-08-29</datein>
-    <pttype>99</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>8702001001</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>40301810800000000001</account>
-    <regulationaccounttype>BANA</regulationaccounttype>
-    <ck>67</ck>
-    <accountcbrbic>048702001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn/>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1276</index>
-    <bic>040702615</bic>
-    <namep>СТАВРОПОЛЬСКОЕ ОТДЕЛЕНИЕ N5230 ПАО СБЕРБАНК</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>07</rgn>
-    <ind>355035</ind>
-    <tnp>г</tnp>
-    <nnp>Ставрополь</nnp>
-    <adr>ул. Ленина, 361</adr>
-    <datein>2015-08-20</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>0702615000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810907020000615</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>58</ck>
-    <accountcbrbic>040702001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1481/1426</regn>
-    <prntbic>044525225</prntbic>
-    <englname>SBERBANK (YUGO-ZAPADNY HEAD OFFICE) STAVROPOL</englname>
-    <swbic>SABRRUMMSP1</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1277</index>
-    <bic>044525341</bic>
-    <namep>АКБ "ФОРА-БАНК" (АО)</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>119021</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>Зубовский бульвар, дом 25</adr>
-    <datein>2007-05-11</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525341000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810300000000341</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>81</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1885</regn>
-    <prntbic/>
-    <englname>FORA-BANK AO</englname>
-    <swbic>FOJSRUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1278</index>
-    <bic>044525340</bic>
-    <namep>ООО "Ориджин Банк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>125047</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>ул. Гашека, д. 6</adr>
-    <datein>2009-02-04</datein>
-    <pttype>20</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525340000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810000000000340</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>59</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3490</regn>
-    <prntbic/>
-    <englname>Origin Bank LLC.</englname>
-    <swbic>LICGRUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1279</index>
-    <bic>040173733</bic>
-    <namep>АЛТАЙСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>01</rgn>
-    <ind>656049</ind>
-    <tnp>г</tnp>
-    <nnp>Барнаул</nnp>
-    <adr>проспект Ленина, д. 39</adr>
-    <datein>2001-04-06</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>0173733000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810100000000733</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>57</ck>
-    <accountcbrbic>040173001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3349/18</regn>
-    <prntbic>044525111</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1280</index>
-    <bic>201000873</bic>
-    <namep>Крайизбирком</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>01</rgn>
-    <ind>656049</ind>
-    <tnp>г</tnp>
-    <nnp>Барнаул</nnp>
-    <adr>пр-т Ленина, 59</adr>
-    <datein>1999-11-29</datein>
-    <pttype>99</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>0173001002</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>40301810800000000001</account>
-    <regulationaccounttype>BANA</regulationaccounttype>
-    <ck>37</ck>
-    <accountcbrbic>040173001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn/>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1281</index>
-    <bic>270000017</bic>
-    <namep>Избирательная комиссия Тульской области</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>70</rgn>
-    <ind>300041</ind>
-    <tnp>г</tnp>
-    <nnp>Тула</nnp>
-    <adr>пр-кт Ленина, зд. 2</adr>
-    <datein>1995-08-21</datein>
-    <pttype>99</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>7003001001</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>40301810700000000001</account>
-    <regulationaccounttype>BANA</regulationaccounttype>
-    <ck>92</ck>
-    <accountcbrbic>047003001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn/>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1282</index>
-    <bic>044525793</bic>
-    <namep>Рязанский РФ АО "Россельхозбанк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>61</rgn>
-    <ind>390000</ind>
-    <tnp>г</tnp>
-    <nnp>Рязань</nnp>
-    <adr>ул. Свободы, 58</adr>
-    <datein>2026-07-28</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525793000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810745374525793</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>31</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3349/58</regn>
-    <prntbic>044525111</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1283</index>
-    <bic>042007855</bic>
-    <namep>ФИЛИАЛ № 3652 БАНКА ВТБ (ПАО)</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>20</rgn>
-    <ind>394018</ind>
-    <tnp>г</tnp>
-    <nnp>Воронеж</nnp>
-    <adr>ул. Платонова, 4</adr>
-    <datein>2017-10-03</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>2007855000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810545250000855</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>60</ck>
-    <accountcbrbic>042007001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1000/96</regn>
-    <prntbic>044525187</prntbic>
-    <englname>VTB Bank (PJSC), Branch № 3652 in Voronezh</englname>
-    <swbic>VTBRRUM2VR3</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1284</index>
-    <bic>044525708</bic>
-    <namep>Прио-Внешторгбанк (ПАО)</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>61</rgn>
-    <ind>390023</ind>
-    <tnp>г</tnp>
-    <nnp>Рязань</nnp>
-    <adr>ул. Есенина, д. 82/26</adr>
-    <datein>2026-08-16</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525708001</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810345374525708</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>69</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>212</regn>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1285</index>
-    <bic>045004728</bic>
-    <namep>ПАО "Томскпромстройбанк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>69</rgn>
-    <ind>634061</ind>
-    <tnp>г</tnp>
-    <nnp>Томск</nnp>
-    <adr>пр-кт Фрунзе, д. 90</adr>
-    <datein>2026-08-17</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>5004728000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810345375004728</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>37</ck>
-    <accountcbrbic>045004001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1720</regn>
-    <prntbic/>
-    <englname>PJSC "Tomskpromstroybank"</englname>
-    <swbic>TMKPRU5TXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1286</index>
-    <bic>044525604</bic>
-    <namep>АО "Банк ФИНАМ"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>127006</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>Настасьинский переулок, дом 7, строение 2</adr>
-    <datein>2016-05-06</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525604000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810745250000604</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>26</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>2799</regn>
-    <prntbic/>
-    <englname>FINAM BANK</englname>
-    <swbic>FNMMRUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1287</index>
-    <bic>044525151</bic>
-    <namep>АО "Банк Русский Стандарт"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>105187</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>ул. Ткацкая, д. 36</adr>
-    <datein>2016-05-11</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525151000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810845250000151</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>72</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>2289</regn>
-    <prntbic/>
-    <englname>RUSSIAN STANDARD BANK</englname>
-    <swbic>RSJSRUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1288</index>
-    <bic>045004051</bic>
-    <namep>Новосибирский филиал РНКО "Р-ИНКАС" (ООО)</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>50</rgn>
-    <ind>630049</ind>
-    <tnp>г</tnp>
-    <nnp>Новосибирск</nnp>
-    <adr>ул. Дмитрия Донского, 11</adr>
-    <datein>2018-10-26</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>5004051000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30103810450045004051</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>51</ck>
-    <accountcbrbic>045004001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3536-К/1</regn>
-    <prntbic>044525063</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1289</index>
-    <bic>045004719</bic>
-    <namep>ФИЛИАЛ № 5440 БАНКА ВТБ (ПАО)</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>50</rgn>
-    <ind>630112</ind>
-    <tnp>г</tnp>
-    <nnp>Новосибирск</nnp>
-    <adr>ул Фрунзе, 232, 234, 234/1</adr>
-    <datein>2017-10-16</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>5004719000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810450040000719</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>13</ck>
-    <accountcbrbic>045004001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1000/91</regn>
-    <prntbic>044525187</prntbic>
-    <englname>VTB BANK (PJSC)</englname>
-    <swbic>VTBRRUM2NS3</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1290</index>
-    <bic>045004816</bic>
-    <namep>Сибирский ф-л ПАО "Банк ПСБ"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>50</rgn>
-    <ind>630099</ind>
-    <tnp>г</tnp>
-    <nnp>Новосибирск</nnp>
-    <adr>ул Серебренниковская, 37 А</adr>
-    <datein>2011-08-29</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>5004816000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810500000000816</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>54</ck>
-    <accountcbrbic>045004001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3251/4</regn>
-    <prntbic>044525555</prntbic>
-    <englname/>
-    <swbic>PRMSRUMMNSB</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1291</index>
-    <bic>045004850</bic>
-    <namep>БАНК "ЛЕВОБЕРЕЖНЫЙ" (ПАО)</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>50</rgn>
-    <ind>630102</ind>
-    <tnp>г</tnp>
-    <nnp>Новосибирск</nnp>
-    <adr>ул. Кирова, дом 48</adr>
-    <datein>2011-08-22</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>5004850000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810100000000850</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>77</ck>
-    <accountcbrbic>045004001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1343</regn>
-    <prntbic/>
-    <englname>Novosibirsk Social Commercial Bank "Levoberezhny" (public joint-stock company)</englname>
-    <swbic>LEVBRU55XXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1292</index>
-    <bic>044525201</bic>
-    <namep>ПАО АКБ "АВАНГАРД"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>119180</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>ул. Большая Якиманка, д. 1</adr>
-    <datein>1998-04-09</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525201000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810000000000201</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>70</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>2879</regn>
-    <prntbic/>
-    <englname>AVANGARD BANK</englname>
-    <swbic>AVJSRUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1293</index>
-    <bic>045209777</bic>
-    <namep>ФИЛИАЛ "ОМСКИЙ" АО "ОТП БАНК"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>52</rgn>
-    <ind>644099</ind>
-    <tnp>г</tnp>
-    <nnp>Омск</nnp>
-    <adr>ул Орджоникидзе, 3 А</adr>
-    <datein>2006-08-23</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>5209777000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810000000000777</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>36</ck>
-    <accountcbrbic>045209001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>2766/5</regn>
-    <prntbic>044525311</prntbic>
-    <englname>JOINT STOCK COMPANY 'OTP BANK' (OMSK BRANCH)</englname>
-    <swbic>OTPVRUMMOMS</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1294</index>
-    <bic>045004774</bic>
-    <namep>ФИЛИАЛ "НОВОСИБИРСКИЙ" АО "АЛЬФА-БАНК"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>50</rgn>
-    <ind>630099</ind>
-    <tnp>г</tnp>
-    <nnp>Новосибирск</nnp>
-    <adr>ул. Советская, зд. 33</adr>
-    <datein>2000-04-14</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>5004774000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810600000000774</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>27</ck>
-    <accountcbrbic>045004001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>1326/15</regn>
-    <prntbic>044525593</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1295</index>
-    <bic>045004778</bic>
-    <namep>ФИЛИАЛ БАНКА "ВБРР" (АО) В Г.НОВОСИБИРСКЕ</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>50</rgn>
-    <ind>630007</ind>
-    <tnp>г</tnp>
-    <nnp>Новосибирск</nnp>
-    <adr>ул Сибревкома, 2</adr>
-    <datein>2017-10-19</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>5004778000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810750040000778</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>66</ck>
-    <accountcbrbic>045004001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3287/13</regn>
-    <prntbic>044525880</prntbic>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1296</index>
-    <bic>044525631</bic>
-    <namep>АО "БКС Банк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>123242</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>вн. тер. г. муниципальный округ Пресненский, ул. Конюшковская, д. 31 стр. 1</adr>
-    <datein>2019-03-18</datein>
-    <pttype>20</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525631000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810145250000631</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>46</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>101</regn>
-    <prntbic/>
-    <englname>"BCS Bank" AO ("BCS Bank" AO)</englname>
-    <swbic>BCSBRU55XXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1297</index>
-    <bic>044525916</bic>
-    <namep>АО "Газэнергобанк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>29</rgn>
-    <ind>248030</ind>
-    <tnp>г</tnp>
-    <nnp>Калуга</nnp>
-    <adr>ул. Плеханова, д.4</adr>
-    <datein>2026-08-25</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525916000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810645374525916</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>16</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>3252</regn>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1298</index>
-    <bic>200000155</bic>
-    <namep>ИК ЛНР</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>43</rgn>
-    <ind>291002</ind>
-    <tnp>г</tnp>
-    <nnp>Луганск</nnp>
-    <adr>ул. Карла Либкнехта, д. 9А, помещ. 319</adr>
-    <datein>2023-04-10</datein>
-    <pttype>99</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4371001102</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>40301810245374371001</account>
-    <regulationaccounttype>BANA</regulationaccounttype>
-    <ck>12</ck>
-    <accountcbrbic>044371001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn/>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1299</index>
-    <bic>044525360</bic>
-    <namep>Филиал "Корпоративный" ПАО "Совкомбанк"</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>45</rgn>
-    <ind>123100</ind>
-    <tnp>г</tnp>
-    <nnp>Москва</nnp>
-    <adr>вн.тер.г. муниципальный округ Пресненский, наб. Краснопресненская, д. 14 стр. 1.</adr>
-    <datein>2018-10-24</datein>
-    <pttype>30</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>4525360000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810445250000360</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>33</ck>
-    <accountcbrbic>044525000</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>963/10</regn>
-    <prntbic>044525987</prntbic>
-    <englname/>
-    <swbic>SOMRRUMMXXX</swbic>
-    <defaultswbic>1</defaultswbic>
-    <dateout/>
-  </row>
-  <row>
-    <index>1300</index>
-    <bic>200000151</bic>
-    <namep>ИК ЗО</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>23</rgn>
-    <ind>272312</ind>
-    <tnp>г</tnp>
-    <nnp>Мелитополь</nnp>
-    <adr>пл. Победы, д.4</adr>
-    <datein>2023-03-15</datein>
-    <pttype>99</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>2368001102</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>40301810645372368001</account>
-    <regulationaccounttype>BANA</regulationaccounttype>
-    <ck>89</ck>
-    <accountcbrbic>042368001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn/>
-    <prntbic/>
-    <englname/>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1301</index>
-    <bic>045004725</bic>
-    <namep>ФИЛИАЛ ПАО "БАНК УРАЛСИБ" В Г.НОВОСИБИРСК</namep>
-    <cntrcd>RU</cntrcd>
-    <rgn>50</rgn>
-    <ind>630049</ind>
-    <tnp>г</tnp>
-    <nnp>Новосибирск</nnp>
-    <adr>Красный пр-т, 184/1</adr>
-    <datein>1998-01-05</datein>
-    <pttype>30</pttype>
-    <srvcs>3</srvcs>
-    <xchtype>1</xchtype>
-    <uid>5004725000</uid>
-    <participantstatus>PSAC</participantstatus>
-    <account>30101810400000000725</account>
-    <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>35</ck>
-    <accountcbrbic>045004001</accountcbrbic>
-    <accountstatus>ACAC</accountstatus>
-    <regn>2275/2</regn>
-    <prntbic>044525787</prntbic>
-    <englname>Public joint stock company "BANK URALSIB"</englname>
-    <swbic/>
-    <defaultswbic/>
-    <dateout/>
-  </row>
-  <row>
-    <index>1302</index>
+    <index>1238</index>
     <bic>295000301</bic>
     <namep>Избирательная комиссия Республики Хакасия</namep>
     <cntrcd>RU</cntrcd>
@@ -36485,7 +34693,119 @@
     <dateout/>
   </row>
   <row>
-    <index>1303</index>
+    <index>1239</index>
+    <bic>044525187</bic>
+    <namep>Банк ВТБ (ПАО)</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>123100</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>Пресненская наб., дом 12</adr>
+    <datein>2024-04-05</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525187000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>40701810945374525187</account>
+    <regulationaccounttype>TRUA</regulationaccounttype>
+    <ck>67</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1000</regn>
+    <prntbic/>
+    <englname>VTB BANK (PJSC)</englname>
+    <swbic>VTBRRUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1240</index>
+    <bic>024501901</bic>
+    <namep>Межрегиональное операционное УФК</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>109240</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>ул. Верхняя Радищевская, д.11, стр.1</adr>
+    <datein>2011-09-13</datein>
+    <pttype>52</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4501002901</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>40816810400000001901</account>
+    <regulationaccounttype>TRSA</regulationaccounttype>
+    <ck>26</ck>
+    <accountcbrbic>044501002</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn/>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1241</index>
+    <bic>043304711</bic>
+    <namep>АО КБ "ХЛЫНОВ"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>33</rgn>
+    <ind>610002</ind>
+    <tnp>г</tnp>
+    <nnp>Киров</nnp>
+    <adr>ул Успенская, 40</adr>
+    <datein>1999-04-26</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>3304711000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810100000000711</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>85</ck>
+    <accountcbrbic>043304001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>254</regn>
+    <prntbic/>
+    <englname>Bank Hlynov</englname>
+    <swbic>KHOARU22</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1242</index>
+    <bic>044525089</bic>
+    <namep>АО КБ "Финансовый ландшафт"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>125167</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>пр-кт Ленинградский, д.47, стр. 3</adr>
+    <datein>2025-07-04</datein>
+    <pttype>20</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525089000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30103810745374525089</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>21</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACDL</accountstatus>
+    <regn>3557</regn>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout>2026-12-09</dateout>
+  </row>
+  <row>
+    <index>1243</index>
     <bic>044525823</bic>
     <namep>Банк ГПБ (АО)</namep>
     <cntrcd>RU</cntrcd>
@@ -36513,7 +34833,1659 @@
     <dateout/>
   </row>
   <row>
-    <index>1304</index>
+    <index>1244</index>
+    <bic>042908001</bic>
+    <namep>ОКЦ № 9 ГУ Банка России по ЦФО</namep>
+    <cntrcd/>
+    <rgn>29</rgn>
+    <ind>248001</ind>
+    <tnp>г</tnp>
+    <nnp>Калуга</nnp>
+    <adr>ул Ленина, 76</adr>
+    <datein>1994-01-20</datein>
+    <pttype>12</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>0</xchtype>
+    <uid>2908001000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account/>
+    <regulationaccounttype/>
+    <ck/>
+    <accountcbrbic/>
+    <accountstatus/>
+    <regn/>
+    <prntbic>044525000</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1245</index>
+    <bic>043207782</bic>
+    <namep>КЕМЕРОВСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>32</rgn>
+    <ind>650000</ind>
+    <tnp>г</tnp>
+    <nnp>Кемерово</nnp>
+    <adr>ул. Ноградская, д. 1</adr>
+    <datein>2002-04-04</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>3207782000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810800000000782</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>66</ck>
+    <accountcbrbic>043207001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3349/56</regn>
+    <prntbic>044525111</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1246</index>
+    <bic>044525123</bic>
+    <namep>МБЭС</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>107996</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>ГСП-6, ул. Маши Порываевой, д. 11</adr>
+    <datein>2016-04-26</datein>
+    <pttype>20</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525123000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810145250000123</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>22</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>7388</regn>
+    <prntbic/>
+    <englname>INTERNATIONAL BANK FOR ECONOMIC CO-OPERATION</englname>
+    <swbic>IBECRUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1247</index>
+    <bic>212000008</bic>
+    <namep>Избирательная комиссия Астраханской области</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>12</rgn>
+    <ind>414000</ind>
+    <tnp>г</tnp>
+    <nnp>Астрахань</nnp>
+    <adr>ул.Советская,д.14</adr>
+    <datein>1995-08-18</datein>
+    <pttype>99</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>1203001001</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>40301810700000000001</account>
+    <regulationaccounttype>BANA</regulationaccounttype>
+    <ck>29</ck>
+    <accountcbrbic>041203001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn/>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1248</index>
+    <bic>044030879</bic>
+    <namep>СПБФ АО БАНК "СНГБ"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>40</rgn>
+    <ind>191014</ind>
+    <tnp>г</tnp>
+    <nnp>Санкт-Петербург</nnp>
+    <adr>Парадная улица, дом 3, корпус 2, литера А</adr>
+    <datein>2016-02-02</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4030879000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810440300000879</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>42</ck>
+    <accountcbrbic>044030001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>588/9</regn>
+    <prntbic>047144709</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1249</index>
+    <bic>044525063</bic>
+    <namep>РНКО "Р-ИНКАС" (ООО)</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>127051</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>Малый Каретный переулок, дом  8</adr>
+    <datein>2017-03-22</datein>
+    <pttype>20</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525063000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30103810245250000063</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>64</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3536-К</regn>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1250</index>
+    <bic>049205805</bic>
+    <namep>ПАО "АК БАРС" БАНК</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>92</rgn>
+    <ind>420066</ind>
+    <tnp>г</tnp>
+    <nnp>Казань</nnp>
+    <adr>ул  Декабристов, 1</adr>
+    <datein>1993-12-23</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>9205805000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810000000000805</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>45</ck>
+    <accountcbrbic>049205001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>2590</regn>
+    <prntbic/>
+    <englname>AK BARS BANK</englname>
+    <swbic>ARRSRU2KXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1251</index>
+    <bic>044525232</bic>
+    <namep>ПАО "МТС-Банк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>115432</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>просп. Андропова, д.18, корп.1</adr>
+    <datein>1998-03-25</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525232000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810600000000232</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>81</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>2268</regn>
+    <prntbic/>
+    <englname>MTS BANK</englname>
+    <swbic>MBRDRUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1252</index>
+    <bic>046614632</bic>
+    <namep>СМОЛЕНСКОЕ ОТДЕЛЕНИЕ N8609 ПАО СБЕРБАНК</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>66</rgn>
+    <ind>214030</ind>
+    <tnp>г</tnp>
+    <nnp>Смоленск</nnp>
+    <adr>ул. Нормандии-Неман, д. 23</adr>
+    <datein>1994-06-01</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>6614632000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810000000000632</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>44</ck>
+    <accountcbrbic>046614001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1481/1389</regn>
+    <prntbic>044525225</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1253</index>
+    <bic>040407795</bic>
+    <namep>КУ АКБ "ЕНИСЕЙ" (ПАО) - ГК "АСВ"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>109240</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>ул. Высоцкого, д. 4</adr>
+    <datein>1997-12-05</datein>
+    <pttype>90</pttype>
+    <srvcs>1</srvcs>
+    <xchtype>0</xchtype>
+    <uid>0407795000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810800000000795</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>26</ck>
+    <accountcbrbic>040407001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>474</regn>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1254</index>
+    <bic>044442001</bic>
+    <namep>ОКЦ № 12 ДГУ Банка России</namep>
+    <cntrcd/>
+    <rgn>44</rgn>
+    <ind>685000</ind>
+    <tnp>г</tnp>
+    <nnp>Магадан</nnp>
+    <adr>ул Пушкина, 4</adr>
+    <datein>1994-01-20</datein>
+    <pttype>12</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4442001000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account/>
+    <regulationaccounttype/>
+    <ck/>
+    <accountcbrbic/>
+    <accountstatus/>
+    <regn/>
+    <prntbic>040507001</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1255</index>
+    <bic>046015327</bic>
+    <namep>Филиал "Ростовский" АО "ОТП Банк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>60</rgn>
+    <ind>347880</ind>
+    <tnp>г</tnp>
+    <nnp>Гуково</nnp>
+    <adr>ул. Красная Горка, д. 3</adr>
+    <datein>2023-11-03</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>6015327000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810345376015327</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>67</ck>
+    <accountcbrbic>046015001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>2766/9</regn>
+    <prntbic>044525311</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1256</index>
+    <bic>042520811</bic>
+    <namep>Конкурсный управляющий АО "ГринКомБанк" - ГК "АСВ"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>109240</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>ул. Высоцкого, д.4</adr>
+    <datein>2017-04-21</datein>
+    <pttype>90</pttype>
+    <srvcs>1</srvcs>
+    <xchtype>0</xchtype>
+    <uid>2520811000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810950040000811</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>81</ck>
+    <accountcbrbic>042520001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1184</regn>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1257</index>
+    <bic>044525593</bic>
+    <namep>АО "АЛЬФА-БАНК"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>107078</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>ул. Каланчевская, д. 27</adr>
+    <datein>1998-03-25</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525593000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810200000000593</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>53</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1326</regn>
+    <prntbic/>
+    <englname>ALFA-BANK</englname>
+    <swbic>ALFARUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1258</index>
+    <bic>044525613</bic>
+    <namep>ГК "АСВ", АСВ.РФ</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>109240</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>ул. Высоцкого, д. 4</adr>
+    <datein>2026-11-18</datein>
+    <pttype>20</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>0</xchtype>
+    <uid>4525613000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30127810045374525613</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>02</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>ГКАСВ</regn>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1259</index>
+    <bic>266000058</bic>
+    <namep>Избирательная комиссия Смоленской области</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>66</rgn>
+    <ind>214008</ind>
+    <tnp>г</tnp>
+    <nnp>Смоленск</nnp>
+    <adr>пл Ленина, 1</adr>
+    <datein>1995-09-15</datein>
+    <pttype>99</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>6614001007</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>40301810800000000541</account>
+    <regulationaccounttype>BANA</regulationaccounttype>
+    <ck>64</ck>
+    <accountcbrbic>046614001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn/>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1260</index>
+    <bic>040394102</bic>
+    <namep>УФК по Ставропольскому краю</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>07</rgn>
+    <ind>355031</ind>
+    <tnp>г</tnp>
+    <nnp>Ставрополь</nnp>
+    <adr>ул. Партизанская, д. 1в</adr>
+    <datein>2026-11-19</datein>
+    <pttype>52</pttype>
+    <srvcs>1</srvcs>
+    <xchtype>0</xchtype>
+    <uid>0394002003</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>40116810045370000113</account>
+    <regulationaccounttype>TRSA</regulationaccounttype>
+    <ck>13</ck>
+    <accountcbrbic>040394002</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn/>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1261</index>
+    <bic>044525147</bic>
+    <namep>АО "Авто Финанс Банк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>109028</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>Серебряническая наб., дом 29</adr>
+    <datein>2016-05-12</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525147000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810545250000147</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>30</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>170</regn>
+    <prntbic/>
+    <englname>RN BANK</englname>
+    <swbic>RNBKRUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1262</index>
+    <bic>042520780</bic>
+    <namep>Филиал "Сибирский" АО "РЕАЛИСТ БАНК"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>25</rgn>
+    <ind>664007</ind>
+    <tnp>г</tnp>
+    <nnp>Иркутск</nnp>
+    <adr>ул. Октябрьской Революции, д. 5</adr>
+    <datein>2019-03-05</datein>
+    <pttype>30</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>2520780000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810750042520780</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>83</ck>
+    <accountcbrbic>042520001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1067/4</regn>
+    <prntbic>044525285</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1263</index>
+    <bic>044030858</bic>
+    <namep>ПЕТЕРБУРГСКИЙ ФИЛИАЛ АО ЮНИКРЕДИТ БАНКА</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>40</rgn>
+    <ind>191025</ind>
+    <tnp>г</tnp>
+    <nnp>Санкт-Петербург</nnp>
+    <adr>наб. реки Фонтанки, 48/2</adr>
+    <datein>1997-12-31</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4030858000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810800000000858</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>60</ck>
+    <accountcbrbic>044030001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1/1</regn>
+    <prntbic>044525545</prntbic>
+    <englname>Petersburg Branch of AO UniCredit Bank</englname>
+    <swbic>IMBKRUMMPET</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1264</index>
+    <bic>042748701</bic>
+    <namep>КБ "ЭНЕРГОТРАНСБАНК" (АО)</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>27</rgn>
+    <ind>236016</ind>
+    <tnp>г</tnp>
+    <nnp>Калининград</nnp>
+    <adr>ул. Клиническая, дом 83 "А"</adr>
+    <datein>1996-12-05</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>2748701000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810800000000701</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>81</ck>
+    <accountcbrbic>042748001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1307</regn>
+    <prntbic/>
+    <englname>CB "ENERGOTRANSBANK" (JSC)</englname>
+    <swbic>ENGORU2KXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1265</index>
+    <bic>044030705</bic>
+    <namep>ПАО "БАЛТИНВЕСТБАНК"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>40</rgn>
+    <ind>197198</ind>
+    <tnp>г</tnp>
+    <nnp>Санкт-Петербург</nnp>
+    <adr>улица Дивенская, дом 1, литера А</adr>
+    <datein>1997-12-31</datein>
+    <pttype>20</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4030705000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810500000000705</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>27</ck>
+    <accountcbrbic>044030001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3176</regn>
+    <prntbic/>
+    <englname>PJSC BALTINVESTBANK</englname>
+    <swbic>UNEBRU2PXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1266</index>
+    <bic>040702788</bic>
+    <namep>ФИЛИАЛ БАНКА ВТБ (ПАО) В Г. СТАВРОПОЛЕ</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>07</rgn>
+    <ind>355035</ind>
+    <tnp>г</tnp>
+    <nnp>Ставрополь</nnp>
+    <adr>ул. Маршала Жукова, д. 7</adr>
+    <datein>1991-08-06</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>0702788000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810100000000788</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>82</ck>
+    <accountcbrbic>040702001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1000/9</regn>
+    <prntbic>044525187</prntbic>
+    <englname/>
+    <swbic>VTBRRUM2STA</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1267</index>
+    <bic>040349788</bic>
+    <namep>КРАСНОДАРСКИЙ ФИЛИАЛ АБ "РОССИЯ"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>03</rgn>
+    <ind>350063</ind>
+    <tnp>г</tnp>
+    <nnp>Краснодар</nnp>
+    <adr>ул. им. Кирова, дом 15, помещ. № 1101</adr>
+    <datein>2013-10-28</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>0349788000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810003490000788</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>68</ck>
+    <accountcbrbic>040349001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>328/20</regn>
+    <prntbic>044030861</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1268</index>
+    <bic>044525615</bic>
+    <namep>Филиал "Открытие" АО "БМ-Банк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>105066</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>ул. Спартаковская, д.5,стр.1, пом.1/2</adr>
+    <datein>2025-01-03</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525615000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810645374525615</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>14</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>2748/64</regn>
+    <prntbic>044525062</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1269</index>
+    <bic>049205131</bic>
+    <namep>АО "Банк 131"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>92</rgn>
+    <ind>420111</ind>
+    <tnp>г</tnp>
+    <nnp>Казань</nnp>
+    <adr>улица Карла Маркса, здание 28</adr>
+    <datein>2019-04-01</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>9205131000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810822029205131</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>32</ck>
+    <accountcbrbic>049205001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3538</regn>
+    <prntbic/>
+    <englname>Bank 131 Joint Stock Company</englname>
+    <swbic>PAYXRU2UXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1270</index>
+    <bic>044525900</bic>
+    <namep>ООО "Цифра банк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>123112</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>вн. тер. г. муниципальный округ Пресненский, 1-й Красногвардейский проезд, д. 15, помещение 1/17</adr>
+    <datein>2015-11-26</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525900000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810245250000900</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>23</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1143</regn>
+    <prntbic/>
+    <englname>LIMITED LIABILITY COMPANY 'CIFRA BANK'</englname>
+    <swbic>FRFLRUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1271</index>
+    <bic>044525111</bic>
+    <namep>АО "Россельхозбанк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>119034</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>Гагаринский переулок, дом 3</adr>
+    <datein>2000-05-12</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525111000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810200000000111</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>73</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3349</regn>
+    <prntbic/>
+    <englname>JSC ROSSELKHOZBANK</englname>
+    <swbic>RUAGRUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1272</index>
+    <bic>044525225</bic>
+    <namep>ПАО Сбербанк</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>117312</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>улица Вавилова, дом 19</adr>
+    <datein>1999-09-27</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525225000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810400000000225</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>78</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1481</regn>
+    <prntbic/>
+    <englname>SBERBANK</englname>
+    <swbic>SABRRUMM012</swbic>
+    <defaultswbic>0</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1273</index>
+    <bic>044525099</bic>
+    <namep>Московский филиал АО "БКС Банк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>129110</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>Проспект Мира, д. 69, стр. 1</adr>
+    <datein>2016-06-17</datein>
+    <pttype>30</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525099000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810745250000099</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>22</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>101/1</regn>
+    <prntbic>044525631</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1274</index>
+    <bic>044525326</bic>
+    <namep>АКБ "Трансстройбанк" (АО)</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>115093</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>ул. Дубининская, д.94</adr>
+    <datein>2015-09-16</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525326000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810845250000326</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>10</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>2807</regn>
+    <prntbic/>
+    <englname>Joint Stock Commercial Bank "Transstroibank" (Joint Stock Company) ("Transstroibank")</englname>
+    <swbic>TRSNRUMM</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1275</index>
+    <bic>040397100</bic>
+    <namep>УФК по Краснодарскому краю</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>03</rgn>
+    <ind>350000</ind>
+    <tnp>г</tnp>
+    <nnp>Краснодар</nnp>
+    <adr>ул Карасунская, 155</adr>
+    <datein>2013-02-25</datein>
+    <pttype>52</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>0397002001</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>40116810900000010001</account>
+    <regulationaccounttype>TRSA</regulationaccounttype>
+    <ck>99</ck>
+    <accountcbrbic>040397002</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn/>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1276</index>
+    <bic>287000077</bic>
+    <namep>Избирательная комиссия Республики Коми</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>87</rgn>
+    <ind>167000</ind>
+    <tnp>г</tnp>
+    <nnp>Сыктывкар</nnp>
+    <adr>ул. Коммунистическая, д. 8</adr>
+    <datein>1995-08-29</datein>
+    <pttype>99</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>8702001001</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>40301810800000000001</account>
+    <regulationaccounttype>BANA</regulationaccounttype>
+    <ck>67</ck>
+    <accountcbrbic>048702001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn/>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1277</index>
+    <bic>040702615</bic>
+    <namep>СТАВРОПОЛЬСКОЕ ОТДЕЛЕНИЕ N5230 ПАО СБЕРБАНК</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>07</rgn>
+    <ind>355035</ind>
+    <tnp>г</tnp>
+    <nnp>Ставрополь</nnp>
+    <adr>ул. Ленина, 361</adr>
+    <datein>2015-08-20</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>0702615000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810907020000615</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>58</ck>
+    <accountcbrbic>040702001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1481/1426</regn>
+    <prntbic>044525225</prntbic>
+    <englname>SBERBANK (YUGO-ZAPADNY HEAD OFFICE) STAVROPOL</englname>
+    <swbic>SABRRUMMSP1</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1278</index>
+    <bic>044525341</bic>
+    <namep>АКБ "ФОРА-БАНК" (АО)</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>119021</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>Зубовский бульвар, дом 25</adr>
+    <datein>2007-05-11</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525341000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810300000000341</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>81</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1885</regn>
+    <prntbic/>
+    <englname>FORA-BANK AO</englname>
+    <swbic>FOJSRUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1279</index>
+    <bic>044525340</bic>
+    <namep>ООО "Ориджин Банк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>125047</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>ул. Гашека, д. 6</adr>
+    <datein>2009-02-04</datein>
+    <pttype>20</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525340000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810000000000340</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>59</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3490</regn>
+    <prntbic/>
+    <englname>Origin Bank LLC.</englname>
+    <swbic>LICGRUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1280</index>
+    <bic>040173733</bic>
+    <namep>АЛТАЙСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>01</rgn>
+    <ind>656049</ind>
+    <tnp>г</tnp>
+    <nnp>Барнаул</nnp>
+    <adr>проспект Ленина, д. 39</adr>
+    <datein>2001-04-06</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>0173733000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810100000000733</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>57</ck>
+    <accountcbrbic>040173001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3349/18</regn>
+    <prntbic>044525111</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1281</index>
+    <bic>201000873</bic>
+    <namep>Крайизбирком</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>01</rgn>
+    <ind>656049</ind>
+    <tnp>г</tnp>
+    <nnp>Барнаул</nnp>
+    <adr>пр-т Ленина, 59</adr>
+    <datein>1999-11-29</datein>
+    <pttype>99</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>0173001002</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>40301810800000000001</account>
+    <regulationaccounttype>BANA</regulationaccounttype>
+    <ck>37</ck>
+    <accountcbrbic>040173001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn/>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1282</index>
+    <bic>270000017</bic>
+    <namep>Избирательная комиссия Тульской области</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>70</rgn>
+    <ind>300041</ind>
+    <tnp>г</tnp>
+    <nnp>Тула</nnp>
+    <adr>пр-кт Ленина, зд. 2</adr>
+    <datein>1995-08-21</datein>
+    <pttype>99</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>7003001001</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>40301810700000000001</account>
+    <regulationaccounttype>BANA</regulationaccounttype>
+    <ck>92</ck>
+    <accountcbrbic>047003001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn/>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1283</index>
+    <bic>044525793</bic>
+    <namep>Рязанский РФ АО "Россельхозбанк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>61</rgn>
+    <ind>390000</ind>
+    <tnp>г</tnp>
+    <nnp>Рязань</nnp>
+    <adr>ул. Свободы, 58</adr>
+    <datein>2026-07-28</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525793000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810745374525793</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>31</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3349/58</regn>
+    <prntbic>044525111</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1284</index>
+    <bic>042007855</bic>
+    <namep>ФИЛИАЛ № 3652 БАНКА ВТБ (ПАО)</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>20</rgn>
+    <ind>394018</ind>
+    <tnp>г</tnp>
+    <nnp>Воронеж</nnp>
+    <adr>ул. Платонова, 4</adr>
+    <datein>2017-10-03</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>2007855000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810545250000855</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>60</ck>
+    <accountcbrbic>042007001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1000/96</regn>
+    <prntbic>044525187</prntbic>
+    <englname>VTB Bank (PJSC), Branch № 3652 in Voronezh</englname>
+    <swbic>VTBRRUM2VR3</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1285</index>
+    <bic>044525708</bic>
+    <namep>Прио-Внешторгбанк (ПАО)</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>61</rgn>
+    <ind>390023</ind>
+    <tnp>г</tnp>
+    <nnp>Рязань</nnp>
+    <adr>ул. Есенина, д. 82/26</adr>
+    <datein>2026-08-16</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525708001</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810345374525708</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>69</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>212</regn>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1286</index>
+    <bic>045004728</bic>
+    <namep>ПАО "Томскпромстройбанк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>69</rgn>
+    <ind>634061</ind>
+    <tnp>г</tnp>
+    <nnp>Томск</nnp>
+    <adr>пр-кт Фрунзе, д. 90</adr>
+    <datein>2026-08-17</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>5004728000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810345375004728</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>37</ck>
+    <accountcbrbic>045004001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1720</regn>
+    <prntbic/>
+    <englname>PJSC "Tomskpromstroybank"</englname>
+    <swbic>TMKPRU5TXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1287</index>
+    <bic>044525604</bic>
+    <namep>АО "Банк ФИНАМ"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>127006</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>Настасьинский переулок, дом 7, строение 2</adr>
+    <datein>2016-05-06</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525604000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810745250000604</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>26</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>2799</regn>
+    <prntbic/>
+    <englname>FINAM BANK</englname>
+    <swbic>FNMMRUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1288</index>
+    <bic>044525151</bic>
+    <namep>АО "Банк Русский Стандарт"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>105187</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>ул. Ткацкая, д. 36</adr>
+    <datein>2016-05-11</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525151000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810845250000151</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>72</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>2289</regn>
+    <prntbic/>
+    <englname>RUSSIAN STANDARD BANK</englname>
+    <swbic>RSJSRUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1289</index>
+    <bic>045004051</bic>
+    <namep>Новосибирский филиал РНКО "Р-ИНКАС" (ООО)</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>50</rgn>
+    <ind>630049</ind>
+    <tnp>г</tnp>
+    <nnp>Новосибирск</nnp>
+    <adr>ул. Дмитрия Донского, 11</adr>
+    <datein>2018-10-26</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>5004051000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30103810450045004051</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>51</ck>
+    <accountcbrbic>045004001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3536-К/1</regn>
+    <prntbic>044525063</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1290</index>
+    <bic>045004719</bic>
+    <namep>ФИЛИАЛ № 5440 БАНКА ВТБ (ПАО)</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>50</rgn>
+    <ind>630112</ind>
+    <tnp>г</tnp>
+    <nnp>Новосибирск</nnp>
+    <adr>ул Фрунзе, 232, 234, 234/1</adr>
+    <datein>2017-10-16</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>5004719000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810450040000719</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>13</ck>
+    <accountcbrbic>045004001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1000/91</regn>
+    <prntbic>044525187</prntbic>
+    <englname>VTB BANK (PJSC)</englname>
+    <swbic>VTBRRUM2NS3</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1291</index>
+    <bic>045004816</bic>
+    <namep>Сибирский ф-л ПАО "Банк ПСБ"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>50</rgn>
+    <ind>630099</ind>
+    <tnp>г</tnp>
+    <nnp>Новосибирск</nnp>
+    <adr>ул Серебренниковская, 37 А</adr>
+    <datein>2011-08-29</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>5004816000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810500000000816</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>54</ck>
+    <accountcbrbic>045004001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3251/4</regn>
+    <prntbic>044525555</prntbic>
+    <englname/>
+    <swbic>PRMSRUMMNSB</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1292</index>
+    <bic>045004850</bic>
+    <namep>БАНК "ЛЕВОБЕРЕЖНЫЙ" (ПАО)</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>50</rgn>
+    <ind>630102</ind>
+    <tnp>г</tnp>
+    <nnp>Новосибирск</nnp>
+    <adr>ул. Кирова, дом 48</adr>
+    <datein>2011-08-22</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>5004850000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810100000000850</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>77</ck>
+    <accountcbrbic>045004001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1343</regn>
+    <prntbic/>
+    <englname>Novosibirsk Social Commercial Bank "Levoberezhny" (public joint-stock company)</englname>
+    <swbic>LEVBRU55XXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1293</index>
+    <bic>044525201</bic>
+    <namep>ПАО АКБ "АВАНГАРД"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>119180</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>ул. Большая Якиманка, д. 1</adr>
+    <datein>1998-04-09</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525201000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810000000000201</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>70</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>2879</regn>
+    <prntbic/>
+    <englname>AVANGARD BANK</englname>
+    <swbic>AVJSRUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1294</index>
+    <bic>045209777</bic>
+    <namep>ФИЛИАЛ "ОМСКИЙ" АО "ОТП БАНК"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>52</rgn>
+    <ind>644099</ind>
+    <tnp>г</tnp>
+    <nnp>Омск</nnp>
+    <adr>ул Орджоникидзе, 3 А</adr>
+    <datein>2006-08-23</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>5209777000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810000000000777</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>36</ck>
+    <accountcbrbic>045209001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>2766/5</regn>
+    <prntbic>044525311</prntbic>
+    <englname>JOINT STOCK COMPANY 'OTP BANK' (OMSK BRANCH)</englname>
+    <swbic>OTPVRUMMOMS</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1295</index>
+    <bic>045004774</bic>
+    <namep>ФИЛИАЛ "НОВОСИБИРСКИЙ" АО "АЛЬФА-БАНК"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>50</rgn>
+    <ind>630099</ind>
+    <tnp>г</tnp>
+    <nnp>Новосибирск</nnp>
+    <adr>ул. Советская, зд. 33</adr>
+    <datein>2000-04-14</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>5004774000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810600000000774</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>27</ck>
+    <accountcbrbic>045004001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>1326/15</regn>
+    <prntbic>044525593</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1296</index>
+    <bic>045004778</bic>
+    <namep>ФИЛИАЛ БАНКА "ВБРР" (АО) В Г.НОВОСИБИРСКЕ</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>50</rgn>
+    <ind>630007</ind>
+    <tnp>г</tnp>
+    <nnp>Новосибирск</nnp>
+    <adr>ул Сибревкома, 2</adr>
+    <datein>2017-10-19</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>5004778000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810750040000778</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>66</ck>
+    <accountcbrbic>045004001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3287/13</regn>
+    <prntbic>044525880</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1297</index>
+    <bic>044525631</bic>
+    <namep>АО "БКС Банк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>123242</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>вн. тер. г. муниципальный округ Пресненский, ул. Конюшковская, д. 31 стр. 1</adr>
+    <datein>2019-03-18</datein>
+    <pttype>20</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525631000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810145250000631</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>46</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>101</regn>
+    <prntbic/>
+    <englname>"BCS Bank" AO ("BCS Bank" AO)</englname>
+    <swbic>BCSBRU55XXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1298</index>
+    <bic>044525916</bic>
+    <namep>АО "Газэнергобанк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>29</rgn>
+    <ind>248030</ind>
+    <tnp>г</tnp>
+    <nnp>Калуга</nnp>
+    <adr>ул. Плеханова, д.4</adr>
+    <datein>2026-08-25</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525916000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810645374525916</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>16</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3252</regn>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1299</index>
+    <bic>200000155</bic>
+    <namep>ИК ЛНР</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>43</rgn>
+    <ind>291002</ind>
+    <tnp>г</tnp>
+    <nnp>Луганск</nnp>
+    <adr>ул. Карла Либкнехта, д. 9А, помещ. 319</adr>
+    <datein>2023-04-10</datein>
+    <pttype>99</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4371001102</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>40301810245374371001</account>
+    <regulationaccounttype>BANA</regulationaccounttype>
+    <ck>12</ck>
+    <accountcbrbic>044371001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn/>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1300</index>
+    <bic>044525360</bic>
+    <namep>Филиал "Корпоративный" ПАО "Совкомбанк"</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>45</rgn>
+    <ind>123100</ind>
+    <tnp>г</tnp>
+    <nnp>Москва</nnp>
+    <adr>вн.тер.г. муниципальный округ Пресненский, наб. Краснопресненская, д. 14 стр. 1.</adr>
+    <datein>2018-10-24</datein>
+    <pttype>30</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>4525360000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810445250000360</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>33</ck>
+    <accountcbrbic>044525000</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>963/10</regn>
+    <prntbic>044525987</prntbic>
+    <englname/>
+    <swbic>SOMRRUMMXXX</swbic>
+    <defaultswbic>1</defaultswbic>
+    <dateout/>
+  </row>
+  <row>
+    <index>1301</index>
+    <bic>200000151</bic>
+    <namep>ИК ЗО</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>23</rgn>
+    <ind>272312</ind>
+    <tnp>г</tnp>
+    <nnp>Мелитополь</nnp>
+    <adr>пл. Победы, д.4</adr>
+    <datein>2023-03-15</datein>
+    <pttype>99</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>2368001102</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>40301810645372368001</account>
+    <regulationaccounttype>BANA</regulationaccounttype>
+    <ck>89</ck>
+    <accountcbrbic>042368001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn/>
+    <prntbic/>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1302</index>
+    <bic>045004725</bic>
+    <namep>ФИЛИАЛ ПАО "БАНК УРАЛСИБ" В Г.НОВОСИБИРСК</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>50</rgn>
+    <ind>630049</ind>
+    <tnp>г</tnp>
+    <nnp>Новосибирск</nnp>
+    <adr>Красный пр-т, 184/1</adr>
+    <datein>1998-01-05</datein>
+    <pttype>30</pttype>
+    <srvcs>3</srvcs>
+    <xchtype>1</xchtype>
+    <uid>5004725000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30101810400000000725</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>35</ck>
+    <accountcbrbic>045004001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>2275/2</regn>
+    <prntbic>044525787</prntbic>
+    <englname>Public joint stock company "BANK URALSIB"</englname>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1303</index>
     <bic>040813733</bic>
     <namep>ХАБАРОВСКИЙ РФ АО "РОССЕЛЬХОЗБАНК"</namep>
     <cntrcd>RU</cntrcd>
@@ -36541,7 +36513,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1305</index>
+    <index>1304</index>
     <bic>046577512</bic>
     <namep>Росбанк филиал Урал АО "ТБанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -36569,7 +36541,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1306</index>
+    <index>1305</index>
     <bic>042202910</bic>
     <namep>Росбанк филиал Приволжье АО "ТБанк"</namep>
     <cntrcd>RU</cntrcd>
@@ -36597,7 +36569,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1307</index>
+    <index>1306</index>
     <bic>230000770</bic>
     <namep>Избирательная комиссия Камчатского края</namep>
     <cntrcd>RU</cntrcd>
@@ -36625,7 +36597,7 @@
     <dateout/>
   </row>
   <row>
-    <index>1308</index>
+    <index>1307</index>
     <bic>048327001</bic>
     <namep>ОКЦ № 14 ЮГУ Банка России</namep>
     <cntrcd/>
@@ -36647,6 +36619,34 @@
     <accountstatus/>
     <regn/>
     <prntbic>040349001</prntbic>
+    <englname/>
+    <swbic/>
+    <defaultswbic/>
+    <dateout/>
+  </row>
+  <row>
+    <index>1308</index>
+    <bic>042202750</bic>
+    <namep>НКО "МОНЕТА" (ООО)</namep>
+    <cntrcd>RU</cntrcd>
+    <rgn>88</rgn>
+    <ind>424000</ind>
+    <tnp>г</tnp>
+    <nnp>Йошкар-Ола</nnp>
+    <adr>ул. Гоголя, д. 2а</adr>
+    <datein>2025-07-07</datein>
+    <pttype>20</pttype>
+    <srvcs>5</srvcs>
+    <xchtype>1</xchtype>
+    <uid>2202750000</uid>
+    <participantstatus>PSAC</participantstatus>
+    <account>30103810345372202750</account>
+    <regulationaccounttype>CRSA</regulationaccounttype>
+    <ck>83</ck>
+    <accountcbrbic>042202001</accountcbrbic>
+    <accountstatus>ACAC</accountstatus>
+    <regn>3508-К</regn>
+    <prntbic/>
     <englname/>
     <swbic/>
     <defaultswbic/>
@@ -36682,26 +36682,26 @@
   </row>
   <row>
     <index>1310</index>
-    <bic>042202750</bic>
-    <namep>НКО "МОНЕТА" (ООО)</namep>
+    <bic>044525084</bic>
+    <namep>Ликвидатор АО "РУНЭТБАНК"</namep>
     <cntrcd>RU</cntrcd>
-    <rgn>88</rgn>
-    <ind>424000</ind>
+    <rgn>45</rgn>
+    <ind>123056</ind>
     <tnp>г</tnp>
-    <nnp>Йошкар-Ола</nnp>
-    <adr>ул. Гоголя, д. 2а</adr>
-    <datein>2025-07-07</datein>
-    <pttype>20</pttype>
-    <srvcs>5</srvcs>
-    <xchtype>1</xchtype>
-    <uid>2202750000</uid>
+    <nnp>Москва</nnp>
+    <adr>ул Гашека, 9, к 4, стр 1</adr>
+    <datein>2016-05-12</datein>
+    <pttype>90</pttype>
+    <srvcs>1</srvcs>
+    <xchtype>0</xchtype>
+    <uid>4525084000</uid>
     <participantstatus>PSAC</participantstatus>
-    <account>30103810345372202750</account>
+    <account>30101810145250000084</account>
     <regulationaccounttype>CRSA</regulationaccounttype>
-    <ck>83</ck>
-    <accountcbrbic>042202001</accountcbrbic>
+    <ck>53</ck>
+    <accountcbrbic>044525000</accountcbrbic>
     <accountstatus>ACAC</accountstatus>
-    <regn>3508-К</regn>
+    <regn>2829</regn>
     <prntbic/>
     <englname/>
     <swbic/>
